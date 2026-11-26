@@ -1,0 +1,419 @@
+[
+  {
+    "id": "bamboleo-gipsy-kings",
+    "title": "Bamboléo",
+    "artist": "Gipsy Kings",
+    "genres": [
+      "gipsy"
+    ],
+    "languages": [
+      "espagnol"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "the-bard-s-song-in-the-forest-blind-guardian",
+    "title": "The Bard's Song (In the Forest)",
+    "artist": "Blind Guardian",
+    "genres": [
+      "power-metal"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "bella-ciao-traditionnel",
+    "title": "Bella ciao",
+    "artist": "Traditionnel",
+    "genres": [],
+    "languages": [
+      "italien"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "blue-bird-ikimono-gakari",
+    "title": "Blue Bird",
+    "artist": "Ikimono-gakari",
+    "genres": [
+      "japan",
+      "anime"
+    ],
+    "languages": [
+      "japonais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "ca-plane-pour-moi-plastic-bertrand",
+    "title": "Ça plane pour moi",
+    "artist": "Plastic Bertrand",
+    "genres": [
+      "humoristique",
+      "rock"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "can-you-feel-my-heart-bring-me-the-horizon",
+    "title": "Can You Feel My Heart",
+    "artist": "Bring Me the Horizon",
+    "genres": [
+      "metal"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "presque-entier"
+  },
+  {
+    "id": "djobi-djoba-gipsy-kings",
+    "title": "Djobi Djoba",
+    "artist": "Gipsy Kings",
+    "genres": [
+      "gipsy"
+    ],
+    "languages": [
+      "espagnol"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "presque-entier"
+  },
+  {
+    "id": "dragostea-din-tei-o-zone",
+    "title": "Dragostea din tei",
+    "artist": "O-Zone",
+    "genres": [
+      "humoristique"
+    ],
+    "languages": [
+      "roumain"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "garota-de-ipanema-tom-jobim",
+    "title": "Garota de Ipanema",
+    "artist": "Tom Jobim",
+    "genres": [],
+    "languages": [
+      "portugais"
+    ],
+    "countries": [
+      "Brésil"
+    ],
+    "instrumental": [],
+    "level": "début"
+  },
+  {
+    "id": "gurenge-lisa",
+    "title": "Gurenge",
+    "artist": "LiSA",
+    "genres": [
+      "japan",
+      "anime"
+    ],
+    "languages": [
+      "japonais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "début"
+  },
+  {
+    "id": "highway-to-hell-ac-dc",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "genres": [
+      "heavy-metal",
+      "rock"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "hijo-de-la-luna-mecano",
+    "title": "Hijo de la luna",
+    "artist": "Mecano",
+    "genres": [],
+    "languages": [
+      "espagnol"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "presque-entier"
+  },
+  {
+    "id": "j-ai-demande-a-la-lune-indochine",
+    "title": "J'ai demandé à la lune",
+    "artist": "Indochine",
+    "genres": [
+      "rock",
+      "france"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "la-terre-est-ronde-orelsan",
+    "title": "La terre est ronde",
+    "artist": "Orelsan",
+    "genres": [
+      "rap"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "début"
+  },
+  {
+    "id": "la-tristitude-oldelaf",
+    "title": "La tristitude",
+    "artist": "Oldelaf",
+    "genres": [
+      "humoristique",
+      "chanson française"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "le-vent-nous-portera-noir-desir",
+    "title": "Le vent nous portera",
+    "artist": "Noir Désir",
+    "genres": [
+      "rock",
+      "france"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "les-champs-elysees-joe-dassin",
+    "title": "Les Champs-Élysées",
+    "artist": "Joe Dassin",
+    "genres": [
+      "chanson française"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "les-copains-d-abord-georges-brassens",
+    "title": "Les copains d'abord",
+    "artist": "Georges Brassens",
+    "genres": [
+      "chanson française"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "mas-que-nada-jorge-ben",
+    "title": "Mas que nada",
+    "artist": "Jorge Ben",
+    "genres": [],
+    "languages": [
+      "portugais"
+    ],
+    "countries": [
+      "Brésil"
+    ],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "mistral-gagnant-renaud",
+    "title": "Mistral gagnant",
+    "artist": "Renaud",
+    "genres": [
+      "chanson française"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "nothing-else-matters-metallica",
+    "title": "Nothing Else Matters",
+    "artist": "Metallica",
+    "genres": [
+      "heavy-metal"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [
+      "intro"
+    ],
+    "level": "soirée"
+  },
+  {
+    "id": "seven-nation-army-the-white-stripes",
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "genres": [
+      "rock"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [
+      "intro"
+    ],
+    "level": "soirée"
+  },
+  {
+    "id": "sweet-child-o-mine-guns-n-roses",
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "genres": [
+      "rock"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "todo"
+  },
+  {
+    "id": "tank-seatbelts",
+    "title": "Tank!",
+    "artist": "Seatbelts",
+    "genres": [
+      "anime",
+      "japan"
+    ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [
+      "intro"
+    ],
+    "level": "soirée"
+  },
+  {
+    "id": "through-the-fire-and-flames-dragonforce",
+    "title": "Through the Fire and Flames",
+    "artist": "DragonForce",
+    "genres": [
+      "power-metal"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "todo"
+  },
+  {
+    "id": "un-autre-monde-telephone",
+    "title": "Un autre monde",
+    "artist": "Téléphone",
+    "genres": [
+      "rock",
+      "france"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "presque-entier"
+  },
+  {
+    "id": "unravel-tk-from-ling-tosite-sigure",
+    "title": "Unravel",
+    "artist": "TK from Ling tosite sigure",
+    "genres": [
+      "japan",
+      "anime"
+    ],
+    "languages": [
+      "japonais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "presque-entier"
+  },
+  {
+    "id": "wonderwall-oasis",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "genres": [
+      "rock"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "zankoku-na-tenshi-no-thesis-yoko-takahashi",
+    "title": "Zankoku na Tenshi no Thesis",
+    "artist": "Yoko Takahashi",
+    "genres": [
+      "anime",
+      "japan"
+    ],
+    "languages": [
+      "japonais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  }
+]

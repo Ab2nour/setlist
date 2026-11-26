@@ -1,0 +1,202 @@
+{
+  "songs": {
+    "bamboleo-gipsy-kings": {
+      "trackId": 958647812,
+      "cover": "3ddf556b723a26ff09664dc445c1f0c0",
+      "album": "Gipsy Kings",
+      "artistPicture": "cf928290e63e7b570c6fbc0c4a9f8e72"
+    },
+    "bella-ciao-traditionnel": {
+      "trackId": 83308528,
+      "cover": "e3ffc601f196c67ebb6a756aa51518b0",
+      "album": "Canti Lontani Nel Tempo (Traditional Italian Songs)"
+    },
+    "blue-bird-ikimono-gakari": {
+      "trackId": 121134202,
+      "cover": "4e21e5785cc9099ee2b464dab6ed273c",
+      "album": "Chou Ikimonobakari Tennen Kinen Members Best Selection"
+    },
+    "ca-plane-pour-moi-plastic-bertrand": {
+      "trackId": 12216125,
+      "cover": "00abf5ccea361c45a212e73773f7c309",
+      "album": "L'Essential",
+      "artistPicture": "28b3154bc0d56b50ae642376293a2056"
+    },
+    "can-you-feel-my-heart-bring-me-the-horizon": {
+      "trackId": 65245760,
+      "cover": "38b98355bf62d69e8955ed5719535efc",
+      "album": "Sempiternal (Expanded Edition)",
+      "artistPicture": "d159e783c1f419ae27fd2deca5b89b54"
+    },
+    "djobi-djoba-gipsy-kings": {
+      "trackId": 958716392,
+      "cover": "437df84ac29952af1a22abc18bf62335",
+      "album": "The Essential Gipsy Kings",
+      "artistPicture": "cf928290e63e7b570c6fbc0c4a9f8e72"
+    },
+    "dragostea-din-tei-o-zone": {
+      "trackId": 1411240392,
+      "cover": "75a7a0c9d2afaad5aaa4d67249eaea29",
+      "album": "DiscO-Zone",
+      "artistPicture": "04ee30db2df194d7b19fc49f53a1c773"
+    },
+    "garota-de-ipanema-tom-jobim": {
+      "trackId": 10968178,
+      "cover": "089a65d4ca9765bd2d27aac40709b797",
+      "album": "Inédito"
+    },
+    "gurenge-lisa": {
+      "trackId": 1093334492,
+      "cover": "1f52bcd67ac5393123b3a272ceec5a5c",
+      "album": "LEO-NiNE",
+      "artistPicture": "abd3a0c8de254aba755884d74425d8d2"
+    },
+    "highway-to-hell-ac-dc": {
+      "trackId": 92719900,
+      "cover": "de48d988a82fc401f4b9bafc2639f7d0",
+      "album": "Highway to Hell",
+      "artistPicture": "7dbc950be70f997ba0cd2b39de7f2aa7"
+    },
+    "hijo-de-la-luna-mecano": {
+      "trackId": 3786211662,
+      "cover": "add801939478bda961afaa51a51ebf6f",
+      "album": "Descanso Dominical / Une Femme Avec Une Femme",
+      "artistPicture": "a7335b62b37653e04be8a9ad32c7b7bd"
+    },
+    "j-ai-demande-a-la-lune-indochine": {
+      "trackId": 870090,
+      "cover": "9675b4e3f8831b8dd027b78d97903727",
+      "album": "Paradize",
+      "artistPicture": "979737d7f35c3321476ca368d344a7e7"
+    },
+    "la-terre-est-ronde-orelsan": {
+      "trackId": 13789085,
+      "cover": "df92a3f9eece374346452bea687278f1",
+      "album": "Le Chant des sirènes",
+      "artistPicture": "cb21b6617783e6050240ba76ca9b3034"
+    },
+    "la-tristitude-oldelaf": {
+      "trackId": 12816847,
+      "cover": "e930ba2e036abe8c6d76467fce4d8676",
+      "album": "Le monde est beau",
+      "artistPicture": "52065256af3ea07de78fecf482418234"
+    },
+    "le-vent-nous-portera-noir-desir": {
+      "trackId": 14352333,
+      "cover": "5291da37fe7d88caa8f7b80c08a3ee0c",
+      "album": "Soyons désinvoltes, n'ayons l'air de rien",
+      "artistPicture": "097cc24347a4a421ff4d3b0d4e18d36b"
+    },
+    "les-champs-elysees-joe-dassin": {
+      "trackId": 561685,
+      "cover": "97672f0531b1e9f65473ae20eeab84b6",
+      "album": "Joe Dassin Éternel...",
+      "artistPicture": "e28eada73b08a6fbf20a0ee7a06df3d8"
+    },
+    "les-copains-d-abord-georges-brassens": {
+      "trackId": 2420855,
+      "cover": "99f17a2e27a41416591fb38e3794c825",
+      "album": "Les Copains D'Abord",
+      "artistPicture": "c1d1e7f0defadb4566e59e8f19fcd45e"
+    },
+    "mas-que-nada-jorge-ben": {
+      "trackId": 4703131,
+      "cover": "40da228e884a8d716f46225f049da2e1",
+      "album": "Samba Esquema Novo",
+      "artistPicture": "286f47429fd6072dc1a4c4203e373f9f"
+    },
+    "mistral-gagnant-renaud": {
+      "trackId": 5151905,
+      "cover": "83a7a070a8239c8d479fe2eb7ee38408",
+      "album": "Mistral gagnant",
+      "artistPicture": "7fb8883264e8b6f598a55e3d88aacc04"
+    },
+    "nothing-else-matters-metallica": {
+      "trackId": 1483825282,
+      "cover": "4f2093c9d25852c8f1937ae5a47b99a6",
+      "album": "Metallica (Remastered 2021)",
+      "artistPicture": "056578a9c2007f69ce198c81875eca41"
+    },
+    "seven-nation-army-the-white-stripes": {
+      "trackId": 1153182282,
+      "cover": "ed0929a4c44d77c4dc524a10748fc2f6",
+      "album": "The White Stripes Greatest Hits",
+      "artistPicture": "aa559e3743497b4433758c6709fb7a78"
+    },
+    "sweet-child-o-mine-guns-n-roses": {
+      "trackId": 518458172,
+      "cover": "8bfe7b3b0985d9ff0751090fb2b6f73f",
+      "album": "Appetite For Destruction (Super Deluxe Edition)",
+      "artistPicture": "c62989722e38d7a2ab18afde3c19bc5c"
+    },
+    "tank-seatbelts": {
+      "trackId": 1006888182,
+      "cover": "23bda74c6dfc6697340f56936f237858",
+      "album": "COWBOY BEBOP (Original Motion Picture Soundtrack)",
+      "artistPicture": "4cee358211542b9200437f22af47c376"
+    },
+    "the-bard-s-song-in-the-forest-blind-guardian": {
+      "trackId": 669641112,
+      "cover": "b734421a13129dab6db4dc062e9e13a9",
+      "album": "Memories of a Time to Come",
+      "artistPicture": "0857e2abab8d975e4bf361fbd8e8e2f5"
+    },
+    "through-the-fire-and-flames-dragonforce": {
+      "trackId": 2213095667,
+      "cover": "d6b27ca7cc8be42e40b5a20d87261927",
+      "album": "Killer Elite",
+      "artistPicture": "9dfb9d035b3e932de5a2f393b3e4ec71"
+    },
+    "un-autre-monde-telephone": {
+      "trackId": 3135726,
+      "cover": "d86ac07c262af1932552f0ead253a974",
+      "album": "Best of",
+      "artistPicture": "515ab34a37147cc6ba275294b58bb3c8"
+    },
+    "unravel-tk-from-ling-tosite-sigure": {
+      "trackId": 975968052,
+      "cover": "61405c13e00050dd0aed08aa92199d98",
+      "album": "Unravel",
+      "artistPicture": "3dbbcdc888939fc6161b856dc47c9cea"
+    },
+    "wonderwall-oasis": {
+      "trackId": 985745702,
+      "cover": "ddb062c517401ee74d8a4df6f895d75e",
+      "album": "(What's The Story) Morning Glory?",
+      "artistPicture": "4bf3bc8291361eb562d188c2b92b7b86"
+    },
+    "zankoku-na-tenshi-no-thesis-yoko-takahashi": {
+      "trackId": 2228605017,
+      "cover": "b81d8073efbfad438433a0b3600d5a2f",
+      "album": "20th century Boys & Girls 2",
+      "artistPicture": "5f00dfbbfba851ce06d79d062f7830e7"
+    }
+  },
+  "artists": {
+    "AC/DC": "7dbc950be70f997ba0cd2b39de7f2aa7",
+    "Blind Guardian": "0857e2abab8d975e4bf361fbd8e8e2f5",
+    "Bring Me the Horizon": "d159e783c1f419ae27fd2deca5b89b54",
+    "DragonForce": "9dfb9d035b3e932de5a2f393b3e4ec71",
+    "Georges Brassens": "c1d1e7f0defadb4566e59e8f19fcd45e",
+    "Gipsy Kings": "cf928290e63e7b570c6fbc0c4a9f8e72",
+    "Guns N' Roses": "c62989722e38d7a2ab18afde3c19bc5c",
+    "Indochine": "979737d7f35c3321476ca368d344a7e7",
+    "Joe Dassin": "e28eada73b08a6fbf20a0ee7a06df3d8",
+    "Jorge Ben": "286f47429fd6072dc1a4c4203e373f9f",
+    "LiSA": "abd3a0c8de254aba755884d74425d8d2",
+    "Mecano": "a7335b62b37653e04be8a9ad32c7b7bd",
+    "Metallica": "056578a9c2007f69ce198c81875eca41",
+    "Noir Désir": "097cc24347a4a421ff4d3b0d4e18d36b",
+    "O-Zone": "04ee30db2df194d7b19fc49f53a1c773",
+    "Oasis": "4bf3bc8291361eb562d188c2b92b7b86",
+    "Oldelaf": "52065256af3ea07de78fecf482418234",
+    "Orelsan": "cb21b6617783e6050240ba76ca9b3034",
+    "Plastic Bertrand": "28b3154bc0d56b50ae642376293a2056",
+    "Renaud": "7fb8883264e8b6f598a55e3d88aacc04",
+    "Seatbelts": "4cee358211542b9200437f22af47c376",
+    "Téléphone": "515ab34a37147cc6ba275294b58bb3c8",
+    "The White Stripes": "aa559e3743497b4433758c6709fb7a78",
+    "TK from Ling tosite sigure": "3dbbcdc888939fc6161b856dc47c9cea",
+    "Yoko Takahashi": "5f00dfbbfba851ce06d79d062f7830e7"
+  }
+}

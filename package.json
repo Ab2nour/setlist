@@ -1,0 +1,42 @@
+{
+  "name": "setlist",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The songs I can play tonight: a phone-first page people reach from a QR code at a gig, hosted on GitHub Pages.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "next build && npx serve out",
+    "check": "biome ci .",
+    "check:fix": "biome check --write .",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test \"src/**/*.test.ts\"",
+    "verify": "npm run check && npm run typecheck && npm run test && npm run build",
+    "import:obsidian": "tsx scripts/import-obsidian.ts",
+    "artwork": "tsx scripts/fetch-artwork.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^1.80.0",
+    "next": "^16.4.6",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "simple-icons": "^16.38.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.7",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.2",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "yaml": "^2.9.1"
+  },
+  "type": "module"
+}
