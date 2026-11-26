@@ -1,48 +1,297 @@
 [
   {
-    "id": "bamboleo-gipsy-kings",
-    "title": "Bamboléo",
-    "artist": "Gipsy Kings",
-    "genres": [
-      "gipsy"
-    ],
-    "languages": [
-      "espagnol"
-    ],
+    "id": "",
+    "title": "",
+    "artist": null,
+    "genres": [],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
   },
   {
-    "id": "the-bard-s-song-in-the-forest-blind-guardian",
-    "title": "The Bard's Song (In the Forest)",
-    "artist": "Blind Guardian",
+    "id": "abcdefu-gayle",
+    "title": "abcdefu",
+    "artist": "Gayle",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "acorda-pedrinho",
+    "title": "Acorda Pedrinho",
+    "artist": null,
+    "genres": [],
+    "languages": [
+      "portugais"
+    ],
+    "countries": [
+      "Brésil"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "again-yui",
+    "title": "Again",
+    "artist": "YUI",
+    "genres": [
+      "anime",
+      "japan"
+    ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "aicha",
+    "title": "Aïcha",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "ain-t-no-rest-for-the-wicked",
+    "title": "Ain't No Rest For the Wicked",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "ain-t-no-sunshine",
+    "title": "Ain't No Sunshine",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "alabina",
+    "title": "Alabina",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "aline",
+    "title": "Aline",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "all-i-want-the-offspring",
+    "title": "All I Want",
+    "artist": "The Offspring",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "all-star-smash-mouth",
+    "title": "All Star",
+    "artist": "Smash Mouth",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "allumer-le-feu",
+    "title": "Allumer le Feu",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "aluminia",
+    "title": "Aluminia",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "always",
+    "title": "Always",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "amsterdam",
+    "title": "Amsterdam",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "baby-one-more-time-britney-spears",
+    "title": "Baby One More Time",
+    "artist": "Britney Spears",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "back-in-black",
+    "title": "Back in Black",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "bad",
+    "title": "Bad",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "bad-to-the-bone",
+    "title": "Bad to the Bone",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": "début"
+  },
+  {
+    "id": "baka-mitai",
+    "title": "Baka Mitai",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "bamboleo",
+    "title": "Bamboleo",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "barbie-girl",
+    "title": "Barbie Girl",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "beat-it",
+    "title": "Beat it",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "beggin",
+    "title": "Beggin'",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "bella-maitre-gims",
+    "title": "Bella",
+    "artist": "Maître Gims",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "billie-jean",
+    "title": "Billie Jean",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "black-catcher",
+    "title": "Black Catcher",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "black-ninja-battle-beast",
+    "title": "Black Ninja",
+    "artist": "Battle Beast",
     "genres": [
       "power-metal"
     ],
-    "languages": [
-      "anglais"
-    ],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
   },
   {
-    "id": "bella-ciao-traditionnel",
-    "title": "Bella ciao",
-    "artist": "Traditionnel",
-    "genres": [],
-    "languages": [
-      "italien"
-    ],
-    "countries": [],
-    "instrumental": [],
-    "level": "soirée"
-  },
-  {
-    "id": "blue-bird-ikimono-gakari",
+    "id": "blue-bird",
     "title": "Blue Bird",
-    "artist": "Ikimono-gakari",
+    "artist": null,
     "genres": [
       "japan",
       "anime"
@@ -52,36 +301,286 @@
     ],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
   },
   {
-    "id": "ca-plane-pour-moi-plastic-bertrand",
-    "title": "Ça plane pour moi",
-    "artist": "Plastic Bertrand",
-    "genres": [
-      "humoristique",
-      "rock"
-    ],
-    "languages": [
-      "français"
-    ],
+    "id": "born-to-be-wild",
+    "title": "Born to Be Wild",
+    "artist": null,
+    "genres": [],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
   },
   {
-    "id": "can-you-feel-my-heart-bring-me-the-horizon",
-    "title": "Can You Feel My Heart",
-    "artist": "Bring Me the Horizon",
-    "genres": [
-      "metal"
-    ],
-    "languages": [
-      "anglais"
-    ],
+    "id": "boulevard-of-broken-dreams-green-day",
+    "title": "Boulevard of Broken Dreams",
+    "artist": "Green Day",
+    "genres": [],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "presque-entier"
+    "level": null
+  },
+  {
+    "id": "break-the-rules",
+    "title": "Break the Rules",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "bring-sally-up",
+    "title": "Bring Sally Up",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "c-est-irreparable",
+    "title": "C'est irréparable",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "ca-c-est-vraiment-toi",
+    "title": "Ça (c'est vraiment toi)",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "call-me",
+    "title": "Call me",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "call-me-maybe",
+    "title": "Call Me Maybe",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "can-t-stop-red-hot-chili-peppers",
+    "title": "Can't Stop",
+    "artist": "Red Hot Chili Peppers",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "cancion-del-mariachi",
+    "title": "Cancion del Mariachi",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "careless-whisper",
+    "title": "Careless Whisper",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "chebba",
+    "title": "Chebba",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "chocolat",
+    "title": "Chocolat",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "comme-d-habitude-claude-francois",
+    "title": "Comme d'habitude",
+    "artist": "Claude François",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "crazy-train",
+    "title": "Crazy Train",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "daddy-doo",
+    "title": "Daddy Doo",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "death-note-op1",
+    "title": "Death Note op1",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "deep-river-blues",
+    "title": "Deep River Blues",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "deixa-a-gira-girar",
+    "title": "Deixa A Gira Girar",
+    "artist": null,
+    "genres": [],
+    "languages": [
+      "portugais"
+    ],
+    "countries": [
+      "Brésil"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "deja-vu",
+    "title": "Deja Vu",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "departure",
+    "title": "Departure",
+    "artist": null,
+    "genres": [
+      "anime",
+      "japan"
+    ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "desole-sexion-d-assaut",
+    "title": "Désolé",
+    "artist": "Sexion d'Assaut",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "despacito",
+    "title": "Despacito",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "diamonds",
+    "title": "Diamonds",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "dieu-ne-ment-jamais-damso",
+    "title": "Dieu ne ment jamais",
+    "artist": "Damso",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "ding-dong-song-gunther",
+    "title": "Ding Dong Song",
+    "artist": "Günther",
+    "genres": [
+      "humoristique"
+    ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "dis-moi",
+    "title": "Dis-moi",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
   },
   {
     "id": "djobi-djoba-gipsy-kings",
@@ -95,97 +594,144 @@
     ],
     "countries": [],
     "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "do-i-wanna-know",
+    "title": "Do I Wanna Know",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "dolphin-in-town",
+    "title": "Dolphin in Town",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "dommage-bigflo-et-oli",
+    "title": "Dommage",
+    "artist": "Bigflo et Oli",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "don-t-stop-believin",
+    "title": "Don't Stop Believin'",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "dreamer-europe",
+    "title": "Dreamer",
+    "artist": "Europe",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "ecstasy-of-gold",
+    "title": "Ecstasy of Gold",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "elle-me-dit-mika",
+    "title": "Elle me dit",
+    "artist": "Mika",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "emmene-moi-danser-ce-soir",
+    "title": "Emmène-moi danser ce soir",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "errors-of-my-way-wishbone-ash",
+    "title": "Errors of My Way",
+    "artist": "Wishbone Ash",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
     "level": "presque-entier"
   },
   {
-    "id": "dragostea-din-tei-o-zone",
-    "title": "Dragostea din tei",
-    "artist": "O-Zone",
-    "genres": [
-      "humoristique"
-    ],
-    "languages": [
-      "roumain"
-    ],
-    "countries": [],
-    "instrumental": [],
-    "level": "soirée"
-  },
-  {
-    "id": "garota-de-ipanema-tom-jobim",
-    "title": "Garota de Ipanema",
-    "artist": "Tom Jobim",
+    "id": "everytime-we-touch-cascada",
+    "title": "Everytime We Touch",
+    "artist": "Cascada",
     "genres": [],
-    "languages": [
-      "portugais"
-    ],
-    "countries": [
-      "Brésil"
-    ],
-    "instrumental": [],
-    "level": "début"
-  },
-  {
-    "id": "gurenge-lisa",
-    "title": "Gurenge",
-    "artist": "LiSA",
-    "genres": [
-      "japan",
-      "anime"
-    ],
-    "languages": [
-      "japonais"
-    ],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "début"
+    "level": null
   },
   {
-    "id": "highway-to-hell-ac-dc",
-    "title": "Highway to Hell",
-    "artist": "AC/DC",
-    "genres": [
-      "heavy-metal",
-      "rock"
-    ],
-    "languages": [
-      "anglais"
-    ],
-    "countries": [],
-    "instrumental": [],
-    "level": "soirée"
-  },
-  {
-    "id": "hijo-de-la-luna-mecano",
-    "title": "Hijo de la luna",
-    "artist": "Mecano",
+    "id": "eye-of-the-tiger-survivor",
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
     "genres": [],
-    "languages": [
-      "espagnol"
-    ],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "presque-entier"
+    "level": null
   },
   {
-    "id": "j-ai-demande-a-la-lune-indochine",
-    "title": "J'ai demandé à la lune",
-    "artist": "Indochine",
+    "id": "feel-good-inc-gorillaz",
+    "title": "Feel Good Inc.",
+    "artist": "Gorillaz",
     "genres": [
-      "rock",
-      "france"
+      "rap"
     ],
-    "languages": [
-      "français"
-    ],
+    "languages": [],
     "countries": [],
     "instrumental": [],
     "level": "soirée"
   },
   {
-    "id": "la-terre-est-ronde-orelsan",
-    "title": "La terre est ronde",
-    "artist": "Orelsan",
+    "id": "femme-liberee",
+    "title": "Femme libérée",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "femme-like-u-k-maro",
+    "title": "Femme Like U",
+    "artist": "K. Maro",
     "genres": [
       "rap"
     ],
@@ -194,42 +740,744 @@
     ],
     "countries": [],
     "instrumental": [],
-    "level": "début"
+    "level": null
   },
   {
-    "id": "la-tristitude-oldelaf",
-    "title": "La tristitude",
-    "artist": "Oldelaf",
+    "id": "the-final-countdown-europe",
+    "title": "The Final Countdown",
+    "artist": "Europe",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "flowers-miley-cyrus",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "fly-me-to-the-moon",
+    "title": "Fly Me to the Moon",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "friendzone-therapie-taxi",
+    "title": "Friendzone",
+    "artist": "Thérapie Taxi",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "gangsta-s-paradise-coolio",
+    "title": "Gangsta's Paradise",
+    "artist": "Coolio",
     "genres": [
-      "humoristique",
-      "chanson française"
+      "rap"
+    ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "gas-gas-gas",
+    "title": "Gas Gas Gas",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "gimme-gimme-gimme",
+    "title": "Gimme Gimme Gimme",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "the-good-the-bad-and-the-ugly",
+    "title": "The Good, the Bad and the Ugly",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "the-grey",
+    "title": "The Grey",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "guren-no-yumiya",
+    "title": "Guren no Yumiya",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "gurenge",
+    "title": "Gurenge",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "happy-pharrell-williams",
+    "title": "Happy",
+    "artist": "Pharrell Williams",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "haunting-me-wishbone-ash",
+    "title": "Haunting Me",
+    "artist": "Wishbone Ash",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "hey-oh",
+    "title": "Hey oh",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "highway-to-hell-ac-dc",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "hit-sale-therapie-taxi",
+    "title": "Hit Sale",
+    "artist": "Thérapie Taxi",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "hit-the-road-jack-ray-charles",
+    "title": "Hit the Road Jack",
+    "artist": "Ray Charles",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": "soirée"
+  },
+  {
+    "id": "holy-diver-dio",
+    "title": "Holy Diver",
+    "artist": "Dio",
+    "genres": [
+      "heavy-metal"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "hotel-california",
+    "title": "Hotel California",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "house-of-the-rising-sun",
+    "title": "House of the Rising Sun",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "i-believe-i-can-fly",
+    "title": "I Believe I Can Fly",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "i-can-t-stop-the-loneliness",
+    "title": "I CAN'T STOP THE LONELINESS",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "i-d-love-to-change-the-world-ten-years-after",
+    "title": "I’d Love to Change the World",
+    "artist": "Ten Years After",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "i-hate-everything-about-you",
+    "title": "I Hate Everything About You",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "i-love-rock-n-roll",
+    "title": "I Love Rock N' Roll",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "i-was-made-for-lovin-you",
+    "title": "I Was Made for Lovin' You",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "i-will-survive",
+    "title": "I Will Survive",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "industry-baby",
+    "title": "Industry Baby",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "itte",
+    "title": "Itte",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "j-ai-demande-a-la-lune",
+    "title": "J'ai demandé à la lune",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "j-ai-oublie-de-vivre",
+    "title": "J'ai oublié de vivre",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "j-ai-vu-romeo-elvis",
+    "title": "J'ai vu",
+    "artist": "Roméo Elvis",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "jalebi-baby",
+    "title": "Jalebi Baby",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "je-suis-malade",
+    "title": "Je suis malade",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "johnny-b-goode-chuck-berry",
+    "title": "Johnny B. Goode",
+    "artist": "Chuck Berry",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "kaikai-kitan",
+    "title": "Kaikai Kitan",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "keelhauled-alestorm",
+    "title": "Keelhauled",
+    "artist": "Alestorm",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "the-kids-aren-t-alright",
+    "title": "The Kids Aren't Alright",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "killing-in-the-name",
+    "title": "Killing in the Name",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "knocking-on-heaven-s-door-guns-n-roses",
+    "title": "Knocking on Heaven's Door",
+    "artist": "Guns N' Roses",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": "presque-entier"
+  },
+  {
+    "id": "komm-susser-tod",
+    "title": "Komm Süsser Tod",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "l-aventurier",
+    "title": "L'Aventurier",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "l-enfant-seul",
+    "title": "L'enfant seul",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "l-italiano",
+    "title": "L'italiano",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "la-bamba",
+    "title": "La Bamba",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "la-boheme",
+    "title": "La bohème",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "la-goffa-lolita",
+    "title": "La Goffa Lolita",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "la-puree-de-ta-mere-34alain34",
+    "title": "La Purée de ta Mère",
+    "artist": "34alain34",
+    "genres": [
+      "humoristique"
     ],
     "languages": [
       "français"
     ],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
   },
   {
-    "id": "le-vent-nous-portera-noir-desir",
-    "title": "Le vent nous portera",
-    "artist": "Noir Désir",
-    "genres": [
-      "rock",
-      "france"
-    ],
-    "languages": [
-      "français"
-    ],
+    "id": "la-seine",
+    "title": "La Seine",
+    "artist": null,
+    "genres": [],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
+  },
+  {
+    "id": "la-valse-a-mille-temps",
+    "title": "La valse à mille temps",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "la-valse-a-mille-temps-1",
+    "title": "La Valse À Mille Temps 1",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "le-coup-de-soleil",
+    "title": "Le Coup de Soleil",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "le-mendiant-de-l-amour-enrico-macias",
+    "title": "Le Mendiant de l'Amour",
+    "artist": "Enrico Macias",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "le-sud-nino-ferrer",
+    "title": "Le Sud",
+    "artist": "Nino Ferrer",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
   },
   {
     "id": "les-champs-elysees-joe-dassin",
     "title": "Les Champs-Élysées",
     "artist": "Joe Dassin",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "les-lacs-du-connemara-michel-sardou",
+    "title": "Les Lacs du Connemara",
+    "artist": "Michel Sardou",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "let-it-be",
+    "title": "Let It Be",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "let-s-get-it-started",
+    "title": "Let's Get It Started",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "levitating-dua-lipa",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "liste-playlists",
+    "title": "_liste-playlists",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "lolita-ash-kidd",
+    "title": "Lolita",
+    "artist": "Ash Kidd",
+    "genres": [
+      "rap"
+    ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "lollipop-mika",
+    "title": "Lollipop",
+    "artist": "Mika",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "lose-yourself-eminem",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "genres": [
+      "rap"
+    ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "lost-in-paradise",
+    "title": "Lost in Paradise",
+    "artist": null,
+    "genres": [
+      "rap",
+      "japan"
+    ],
+    "languages": [
+      "japonais",
+      "anglais"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "love-dramatic",
+    "title": "Love Dramatic",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "ma-becane",
+    "title": "Ma Bécane",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "ma-philosophie",
+    "title": "Ma Philosophie",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "magic-ways-tatsuro-yamashita",
+    "title": "Magic Ways",
+    "artist": "Tatsuro Yamashita",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "man-on-the-silver-mountain-rainbow",
+    "title": "Man on the Silver Mountain",
+    "artist": "Rainbow",
+    "genres": [
+      "heavy-metal"
+    ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "montero",
+    "title": "Montero",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "moonlight-shadow",
+    "title": "Moonlight Shadow",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "mourir-d-aimer-charles-aznavour",
+    "title": "Mourir d'Aimer",
+    "artist": "Charles Aznavour",
     "genres": [
       "chanson française"
     ],
@@ -237,27 +1485,35 @@
       "français"
     ],
     "countries": [],
-    "instrumental": [],
-    "level": "soirée"
+    "instrumental": [
+      "intro"
+    ],
+    "level": null
   },
   {
-    "id": "les-copains-d-abord-georges-brassens",
-    "title": "Les copains d'abord",
-    "artist": "Georges Brassens",
-    "genres": [
-      "chanson française"
-    ],
-    "languages": [
-      "français"
-    ],
+    "id": "my-way-frank-sinatra",
+    "title": "My Way",
+    "artist": "Frank Sinatra",
+    "genres": [],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
   },
   {
-    "id": "mas-que-nada-jorge-ben",
-    "title": "Mas que nada",
-    "artist": "Jorge Ben",
+    "id": "nantokanare",
+    "title": "Nantokanare",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "nao-para",
+    "title": "Nao Para",
+    "artist": null,
     "genres": [],
     "languages": [
       "portugais"
@@ -266,53 +1522,420 @@
       "Brésil"
     ],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
   },
   {
-    "id": "mistral-gagnant-renaud",
-    "title": "Mistral gagnant",
-    "artist": "Renaud",
-    "genres": [
-      "chanson française"
-    ],
-    "languages": [
-      "français"
-    ],
+    "id": "ne-ici-doc-gyneco",
+    "title": "Né ici",
+    "artist": "Doc Gynéco",
+    "genres": [],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
   },
   {
-    "id": "nothing-else-matters-metallica",
-    "title": "Nothing Else Matters",
-    "artist": "Metallica",
+    "id": "oh-chuva",
+    "title": "Oh! Chuva",
+    "artist": null,
+    "genres": [],
+    "languages": [
+      "portugais"
+    ],
+    "countries": [
+      "Brésil"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "ohayou-keno",
+    "title": "Ohayou",
+    "artist": "Keno",
+    "genres": [
+      "anime",
+      "japan"
+    ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "on-va-s-aimer-gilbert-montagne",
+    "title": "On va s'aimer",
+    "artist": "Gilbert Montagné",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "papaoutai",
+    "title": "Papaoutai",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "piano-man",
+    "title": "Piano Man",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "plastic-love",
+    "title": "Plastic Love",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "the-poet-and-the-muse",
+    "title": "The Poet and the Muse",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "prisoners-in-paradise",
+    "title": "Prisoners in Paradise",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "quimbara",
+    "title": "Quimbara",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "quoi-d-neuf-scooby-doo",
+    "title": "Quoi d'neuf Scooby-Doo",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "rainbow-in-the-dark-dio",
+    "title": "Rainbow in the Dark",
+    "artist": "Dio",
     "genres": [
       "heavy-metal"
     ],
-    "languages": [
-      "anglais"
-    ],
+    "languages": [],
     "countries": [],
-    "instrumental": [
-      "intro"
-    ],
-    "level": "soirée"
+    "instrumental": [],
+    "level": null
   },
   {
-    "id": "seven-nation-army-the-white-stripes",
+    "id": "readme",
+    "title": "_readme",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "renai-circulation",
+    "title": "Renai Circulation",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "santiano",
+    "title": "Santiano",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "sara-perche-ti-amo",
+    "title": "Sara Perché ti Amo",
+    "artist": null,
+    "genres": [],
+    "languages": [
+      "italien"
+    ],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "september",
+    "title": "September",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "seul-garou",
+    "title": "Seul",
+    "artist": "Garou",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "seven-nation-army",
     "title": "Seven Nation Army",
-    "artist": "The White Stripes",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "sexy-and-i-know-it",
+    "title": "Sexy and I Know It",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "shape-of-you",
+    "title": "Shape of You",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "she-s-gone",
+    "title": "She's Gone",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "siffler-sur-la-colline",
+    "title": "Siffler sur la colline",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "simple-man",
+    "title": "Simple Man",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "skyfall",
+    "title": "Skyfall",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "smells-like-teen-spirit",
+    "title": "Smells Like Teen Spirit",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "smoke-on-the-water-deep-purple",
+    "title": "Smoke on the Water",
+    "artist": "Deep Purple",
     "genres": [
       "rock"
     ],
-    "languages": [
-      "anglais"
-    ],
+    "languages": [],
     "countries": [],
-    "instrumental": [
-      "intro"
-    ],
-    "level": "soirée"
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "smooth-criminal",
+    "title": "Smooth Criminal",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "snow-red-hot-chili-peppers",
+    "title": "Snow",
+    "artist": "Red Hot Chili Peppers",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "solaar-pleure",
+    "title": "Solaar Pleure",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "sometime-world-wishbone-ash",
+    "title": "Sometime World",
+    "artist": "Wishbone Ash",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "stan",
+    "title": "Stan",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "stand-by-me",
+    "title": "Stand By Me",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "stay",
+    "title": "Stay",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "stay-with-me",
+    "title": "Stay With Me",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "stayin-alive",
+    "title": "Stayin' Alive",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "still-got-the-blues-gary-moore",
+    "title": "Still Got the Blues",
+    "artist": "Gary Moore",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "still-loving-you",
+    "title": "Still Loving You",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "stolen-dance",
+    "title": "Stolen Dance",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "sunny",
+    "title": "Sunny",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
   },
   {
     "id": "sweet-child-o-mine-guns-n-roses",
@@ -321,99 +1944,365 @@
     "genres": [
       "rock"
     ],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "sweet-home-alabama",
+    "title": "Sweet Home Alabama",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "swing-de-campo-grande",
+    "title": "Swing de Campo Grande",
+    "artist": null,
+    "genres": [],
     "languages": [
-      "anglais"
+      "portugais"
+    ],
+    "countries": [
+      "Brésil"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "throw-down-the-sword-wishbone-ash",
+    "title": "Throw Down the Sword",
+    "artist": "Wishbone Ash",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "time-time-trei-degete",
+    "title": "Time Time",
+    "artist": "Trei Degete",
+    "genres": [
+      "humoristique"
+    ],
+    "languages": [
+      "roumain"
     ],
     "countries": [],
     "instrumental": [],
-    "level": "todo"
+    "level": null
   },
   {
-    "id": "tank-seatbelts",
-    "title": "Tank!",
-    "artist": "Seatbelts",
+    "id": "todo-a-mettre-dans-playlists",
+    "title": "_todo-à-mettre-dans-playlists",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "toxicity",
+    "title": "Toxicity",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "trigue-lycee",
+    "title": "Trigue Lycee",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "the-trooper-iron-maiden",
+    "title": "The Trooper",
+    "artist": "Iron Maiden",
     "genres": [
-      "anime",
-      "japan"
+      "heavy-metal"
     ],
     "languages": [],
     "countries": [],
-    "instrumental": [
-      "intro"
-    ],
-    "level": "soirée"
+    "instrumental": [],
+    "level": null
   },
   {
-    "id": "through-the-fire-and-flames-dragonforce",
-    "title": "Through the Fire and Flames",
-    "artist": "DragonForce",
+    "id": "tuyo",
+    "title": "Tuyo",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "undone-the-sweater-song",
+    "title": "Undone - The Sweater Song",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "vanessa-doc-gyneco",
+    "title": "Vanessa",
+    "artist": "Doc Gynéco",
     "genres": [
-      "power-metal"
+      "rap"
     ],
-    "languages": [
-      "anglais"
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "vas-y-francky",
+    "title": "Vas-y Francky",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "vesoul",
+    "title": "Vesoul",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "virtual-insanity",
+    "title": "Virtual Insanity",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "volare-gipsy-kings",
+    "title": "Volare",
+    "artist": "Gipsy Kings",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "war-poets-of-the-fall",
+    "title": "War",
+    "artist": "Poets of the Fall",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "warriors-of-the-world-united-manowar",
+    "title": "Warriors of the World United",
+    "artist": "Manowar",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "we-are-the-champions",
+    "title": "We Are The Champions",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "we-bring-an-arsenal-lostprophets",
+    "title": "We Bring an Arsenal",
+    "artist": "Lostprophets",
+    "genres": [
+      "rock"
     ],
+    "languages": [],
     "countries": [],
     "instrumental": [],
     "level": "todo"
   },
   {
-    "id": "un-autre-monde-telephone",
-    "title": "Un autre monde",
-    "artist": "Téléphone",
+    "id": "we-own-the-night-dance-gavin-dance",
+    "title": "We Own the Night",
+    "artist": "Dance Gavin Dance",
     "genres": [
-      "rock",
-      "france"
+      "metal"
     ],
-    "languages": [
-      "français"
-    ],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "presque-entier"
+    "level": null
   },
   {
-    "id": "unravel-tk-from-ling-tosite-sigure",
-    "title": "Unravel",
-    "artist": "TK from Ling tosite sigure",
-    "genres": [
-      "japan",
-      "anime"
-    ],
-    "languages": [
-      "japonais"
-    ],
+    "id": "we-will-rock-you",
+    "title": "We Will Rock You",
+    "artist": null,
+    "genres": [],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "presque-entier"
+    "level": null
   },
   {
-    "id": "wonderwall-oasis",
+    "id": "whistle-flo-rida",
+    "title": "Whistle",
+    "artist": "Flo Rida",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "will-the-circle-be-unbroken",
+    "title": "Will the Circle be Unbroken",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "wings-of-desire-wishbone-ash",
+    "title": "Wings Of Desire",
+    "artist": "Wishbone Ash",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "witch-doctor",
+    "title": "Witch Doctor",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "wonderwall",
     "title": "Wonderwall",
-    "artist": "Oasis",
-    "genres": [
-      "rock"
-    ],
-    "languages": [
-      "anglais"
-    ],
+    "artist": null,
+    "genres": [],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
   },
   {
-    "id": "zankoku-na-tenshi-no-thesis-yoko-takahashi",
-    "title": "Zankoku na Tenshi no Thesis",
-    "artist": "Yoko Takahashi",
-    "genres": [
-      "anime",
-      "japan"
-    ],
-    "languages": [
-      "japonais"
-    ],
+    "id": "wonderwall-1",
+    "title": "Wonderwall 1",
+    "artist": null,
+    "genres": [],
+    "languages": [],
     "countries": [],
     "instrumental": [],
-    "level": "soirée"
+    "level": null
+  },
+  {
+    "id": "y-m-c-a-village-people",
+    "title": "Y.M.C.A",
+    "artist": "Village People",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "ya-zina",
+    "title": "Ya Zina",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "yoru-ni-kakeru",
+    "title": "Yoru ni Kakeru",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "you-can-leave-your-hat-on",
+    "title": "You can leave your hat on",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "you-can-t-take-me-bryan-adams",
+    "title": "You Can't Take Me",
+    "artist": "Bryan Adams",
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "youth-gone-wild",
+    "title": "Youth Gone Wild",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "zouglou-dance",
+    "title": "Zouglou Dance",
+    "artist": null,
+    "genres": [],
+    "languages": [],
+    "countries": [],
+    "instrumental": [],
+    "level": null
   }
 ]
