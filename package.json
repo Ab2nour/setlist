@@ -10,6 +10,8 @@
     "dev": "next dev",
     "build": "next build",
     "preview": "next build && npx serve out",
+    "dev:webpack": "next dev --webpack",
+    "build:webpack": "next build --webpack",
     "check": "biome ci .",
     "check:fix": "biome check --write .",
     "typecheck": "tsc --noEmit",
