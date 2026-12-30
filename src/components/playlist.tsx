@@ -106,7 +106,7 @@ export function Playlist({ playable, learning }: Props) {
       <TopRequests requests={requests} onOpen={setOpen} />
       <ArtistStrip artists={artists} selected={artist} onSelect={setArtist} />
 
-      <div className="sticky top-0 z-30 -mx-4 mt-8 border-b border-line/70 bg-bg/85 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3 backdrop-blur-md">
+      <div className="sticky top-0 z-30 -mx-4 mt-8 border-b border-line/70 bg-bg/85 px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-2.5 backdrop-blur-md">
         <div className="flex items-center gap-2">
           <label className="relative min-w-0 flex-1">
             <span className="sr-only">Chercher un morceau</span>
@@ -133,43 +133,30 @@ export function Playlist({ playable, learning }: Props) {
           </label>
           <SortToggle value={sort} onChange={setSort} />
         </div>
-        {(genre || language || artist) && (
+        {/* The genre and language rows stay in view while scrolling, so a
+            filter is always one tap away; only the artist needs a pill. */}
+        <ChipRow
+          label="Genre"
+          all="Tous les genres"
+          options={genres}
+          value={genre}
+          onChange={setGenre}
+          format={genreLabel}
+        />
+        <ChipRow
+          label="Langue"
+          all="Toutes les langues"
+          options={languages}
+          value={language}
+          onChange={setLanguage}
+          format={languageLabel}
+        />
+        {artist && (
           <div className="mt-2 flex flex-wrap gap-1.5 text-sm">
-            {artist && (
-              <ActivePill label={artist} onClear={() => setArtist(null)} />
-            )}
-            {genre && (
-              <ActivePill
-                label={genreLabel(genre)}
-                onClear={() => setGenre(null)}
-              />
-            )}
-            {language && (
-              <ActivePill
-                label={languageLabel(language)}
-                onClear={() => setLanguage(null)}
-              />
-            )}
+            <ActivePill label={artist} onClear={() => setArtist(null)} />
           </div>
         )}
       </div>
-
-      <ChipRow
-        label="Genre"
-        all="Tous les genres"
-        options={genres}
-        value={genre}
-        onChange={setGenre}
-        format={genreLabel}
-      />
-      <ChipRow
-        label="Langue"
-        all="Toutes les langues"
-        options={languages}
-        value={language}
-        onChange={setLanguage}
-        format={languageLabel}
-      />
 
       <div className="mt-6 flex items-center justify-between gap-3">
         <div>
@@ -338,7 +325,7 @@ function ChipRow({
 }) {
   if (options.length < 2) return null;
   const chip =
-    "flex h-10 shrink-0 items-center gap-1.5 rounded-full border px-4 text-[15px] font-medium transition-colors";
+    "flex h-9 shrink-0 items-center gap-1.5 rounded-full border px-3.5 text-[15px] font-medium transition-colors";
   const on = "border-ink bg-ink text-bg";
   const off = "border-line bg-surface text-ink";
   return (
@@ -346,7 +333,7 @@ function ChipRow({
     <div
       role="group"
       aria-label={label}
-      className="no-scrollbar -mx-4 mt-3 flex gap-2 overflow-x-auto px-4"
+      className="no-scrollbar -mx-4 mt-2 flex gap-2 overflow-x-auto px-4"
     >
       <button
         type="button"
