@@ -8,6 +8,7 @@ import {
   fold,
   genreLabel,
   groupByInitial,
+  groupSongs,
   LEVELS,
   matchesQuery,
   partitionByLevel,
@@ -142,6 +143,23 @@ describe("sorting and grouping", () => {
     assert.deepEqual(
       groupByInitial(songs, "title").map((g) => g.initial),
       ["B", "C", "L", "W", "#"],
+    );
+  });
+
+  it("groups by first genre, biggest first, untagged last", () => {
+    const tagged = [
+      song("a", { genres: ["rock"] }),
+      song("b", { genres: ["rap", "rock"] }),
+      song("c", { genres: ["rock"] }),
+      song("d"),
+    ];
+    assert.deepEqual(
+      groupSongs(tagged, "genre").map((g) => [g.initial, g.songs.length]),
+      [
+        ["Rock", 2],
+        ["Rap", 1],
+        ["Autres", 1],
+      ],
     );
   });
 

@@ -6,6 +6,11 @@
       "album": "BAD TO THE BONE",
       "artistPicture": "ef3a5ad96dd91f588ab17af83267579c"
     },
+    "bob-l-eponge-generique-bob-l-eponge": {
+      "trackId": 4409348701,
+      "cover": "74f53a6f1f0e8fb9152fdaf0f69938f7",
+      "album": "Bob l'éponge"
+    },
     "born-to-be-wild-steppenwolf": {
       "trackId": 540202122,
       "cover": "164e4c358a1984b300a62de87cbd2948",
@@ -102,6 +107,12 @@
       "album": "Eddy Rocker",
       "artistPicture": "970fb97d13e779a2157900b5b9b36ac4"
     },
+    "sara-perche-ti-amo-ricchi-e-poveri": {
+      "trackId": 636405,
+      "cover": "9f173ad75f8deb47cc739208fac80e08",
+      "album": "Nur das Beste",
+      "artistPicture": "ddafc65f2103161d307df0c40754969f"
+    },
     "siffler-sur-la-colline-joe-dassin": {
       "trackId": 561690,
       "cover": "97672f0531b1e9f65473ae20eeab84b6",
@@ -120,11 +131,11 @@
       "album": "Premiere consultation",
       "artistPicture": "b36d9a149ec8eb147bc2afec95cbb01b"
     },
-    "volare-domenico-modugno": {
-      "trackId": 121617032,
-      "cover": "ce25853b695ff6b4b4e3a6842414ef44",
-      "album": "Domenico Modugno Canta Sus Mejores Canciones",
-      "artistPicture": "780ab57d08a9de3e4138b9e746041707"
+    "volare-gipsy-kings": {
+      "trackId": 958716372,
+      "cover": "437df84ac29952af1a22abc18bf62335",
+      "album": "The Essential Gipsy Kings",
+      "artistPicture": "cf928290e63e7b570c6fbc0c4a9f8e72"
     },
     "what-s-new-scooby-doo-simple-plan": {
       "trackId": 1427468902,
@@ -152,10 +163,10 @@
     "Cascada": "88f368baf795e0f97208dec4f7a078d1",
     "Coolio": "0724e94c3a5dce2b270702cfbebc376a",
     "Doc Gynéco": "b36d9a149ec8eb147bc2afec95cbb01b",
-    "Domenico Modugno": "780ab57d08a9de3e4138b9e746041707",
     "Eddy Mitchell": "970fb97d13e779a2157900b5b9b36ac4",
     "Elvis Presley": "935d35a45e061e7640a0becfa42cef6e",
     "George Thorogood": "ef3a5ad96dd91f588ab17af83267579c",
+    "Gipsy Kings": "cf928290e63e7b570c6fbc0c4a9f8e72",
     "Joe Dassin": "e28eada73b08a6fbf20a0ee7a06df3d8",
     "Khaled": "483c469efb0d772f1aca7359739c80ce",
     "Little Richard": "c53b7d18669a0fef856fc2ef5b6cb8f5",
@@ -163,6 +174,7 @@
     "Mika": "411304c08d869b93327388d4c4e6bf38",
     "Mötley Crüe": "d529459694624ce9c7804d7612a845eb",
     "PZK": "49d8d13b6392521555780ab3e72b6c66",
+    "Ricchi e Poveri": "ddafc65f2103161d307df0c40754969f",
     "Sexion d'Assaut": "8aa7f0adee4ee809244019d64c5191b5",
     "Simple Plan": "1e412c04fde69f9a22bd3874adf5f60d",
     "Steppenwolf": "9fd3e94857f8ce52f44d1facadfd3709",

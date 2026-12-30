@@ -9,7 +9,7 @@ import {
   countValues,
   filterSongs,
   genreLabel,
-  groupByInitial,
+  groupSongs,
   languageLabel,
   type SortKey,
 } from "@/lib/songs";
@@ -30,7 +30,7 @@ export function Playlist({ playable, learning }: Props) {
   const [genre, setGenre] = useState<string | null>(null);
   const [language, setLanguage] = useState<string | null>(null);
   const [artist, setArtist] = useState<string | null>(null);
-  const [sort, setSort] = useState<SortKey>("title");
+  const [sort, setSort] = useState<SortKey>("genre");
   const [open, setOpen] = useState<SongWithArt | null>(null);
   const deferredQuery = useDeferredValue(query);
   const live = useLive();
@@ -49,7 +49,7 @@ export function Playlist({ playable, learning }: Props) {
 
   const filters = { query: deferredQuery, genre, language, artist };
   const shown = filterSongs(playable, filters);
-  const groups = groupByInitial(shown, sort);
+  const groups = groupSongs(shown, sort);
   const learningShown = filterSongs(learning, filters);
   const filtered =
     query.trim() !== "" ||
@@ -216,8 +216,19 @@ export function Playlist({ playable, learning }: Props) {
         <div className="mt-1">
           {groups.map((group) => (
             <section key={group.initial} aria-label={group.initial}>
-              <h3 className="mt-4 mb-0.5 font-display text-sm font-bold tracking-widest text-accent">
+              <h3
+                className={
+                  sort === "genre"
+                    ? "mt-7 mb-1 flex items-baseline gap-2 font-display text-lg font-bold tracking-tight"
+                    : "mt-4 mb-0.5 font-display text-sm font-bold tracking-widest text-accent"
+                }
+              >
                 {group.initial}
+                {sort === "genre" && (
+                  <span className="text-sm font-medium text-ink-muted">
+                    {group.songs.length}
+                  </span>
+                )}
               </h3>
               <ul>
                 {group.songs.map((song) => (
@@ -284,6 +295,7 @@ function SortToggle({
   onChange: (key: SortKey) => void;
 }) {
   const options: [SortKey, string][] = [
+    ["genre", "Genre"],
     ["title", "Titre"],
     ["artist", "Artiste"],
   ];
@@ -300,7 +312,7 @@ function SortToggle({
           type="button"
           aria-pressed={value === key}
           onClick={() => onChange(key)}
-          className="rounded-xl px-3 font-medium text-ink-muted aria-pressed:bg-ink aria-pressed:text-bg"
+          className="rounded-xl px-2.5 font-medium text-ink-muted aria-pressed:bg-ink aria-pressed:text-bg"
         >
           {label}
         </button>

@@ -16,6 +16,22 @@
     "level": null
   },
   {
+    "id": "bob-l-eponge-generique-bob-l-eponge",
+    "title": "Bob l'éponge (générique)",
+    "artist": "Bob l'éponge",
+    "genres": [
+      "dessin animé"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "born-to-be-wild-steppenwolf",
     "title": "Born to Be Wild",
     "artist": "Steppenwolf",
@@ -276,6 +292,22 @@
     "level": null
   },
   {
+    "id": "sara-perche-ti-amo-ricchi-e-poveri",
+    "title": "Sarà perché ti amo",
+    "artist": "Ricchi e Poveri",
+    "genres": [
+      "variété italienne"
+    ],
+    "languages": [
+      "italien"
+    ],
+    "countries": [
+      "Italie"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "siffler-sur-la-colline-joe-dassin",
     "title": "Siffler sur la colline",
     "artist": "Joe Dassin",
@@ -324,17 +356,17 @@
     "level": null
   },
   {
-    "id": "volare-domenico-modugno",
+    "id": "volare-gipsy-kings",
     "title": "Volare",
-    "artist": "Domenico Modugno",
+    "artist": "Gipsy Kings",
     "genres": [
-      "variété italienne"
+      "gipsy"
     ],
     "languages": [
       "italien"
     ],
     "countries": [
-      "Italie"
+      "France"
     ],
     "instrumental": [],
     "level": null
@@ -344,6 +376,7 @@
     "title": "What's New Scooby-Doo?",
     "artist": "Simple Plan",
     "genres": [
+      "dessin animé",
       "rock"
     ],
     "languages": [

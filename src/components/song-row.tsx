@@ -37,7 +37,8 @@ export function SongRow({ song, sort, onOpen, live }: Props) {
     sort === "artist" && song.artist
       ? [song.artist, song.title]
       : [song.title, song.artist];
-  const genre = song.genres[0];
+  // Under a genre heading, the genre on every line would only repeat it.
+  const genre = sort === "genre" ? undefined : song.genres[0];
   const detail = [secondary, genre ? genreLabel(genre) : null]
     .filter(Boolean)
     .join(" · ");

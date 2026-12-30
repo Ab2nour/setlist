@@ -30,6 +30,9 @@ export type Song = {
  */
 const GENRE_LABELS: Record<string, string> = {
   humoristique: "Humour",
+  "dessin animé": "Dessins animés",
+  "variété italienne": "Variété italienne",
+  "rock'n'roll": "Rock'n'roll",
   "chanson française": "Chanson française",
   rock: "Rock",
   "heavy-metal": "Heavy metal",
@@ -125,7 +128,7 @@ export function countValues(
     .sort((a, b) => b.count - a.count || a.value.localeCompare(b.value, "fr"));
 }
 
-export type SortKey = "title" | "artist";
+export type SortKey = "genre" | "title" | "artist";
 
 /**
  * Songs are filed as their title reads, so the audience finds "Les copains
@@ -167,6 +170,36 @@ export function groupByInitial<T extends Song>(
     ...groups.filter((g) => g.initial !== "#"),
     ...groups.filter((g) => g.initial === "#"),
   ];
+}
+
+/** Under each song's first genre, biggest genre first; the rest at the end. */
+export function groupByGenre<T extends Song>(
+  songs: T[],
+): { initial: string; songs: T[] }[] {
+  const byGenre = new Map<string, T[]>();
+  for (const song of sortSongs(songs, "title")) {
+    const genre = song.genres[0] ?? "";
+    byGenre.set(genre, [...(byGenre.get(genre) ?? []), song]);
+  }
+  return [...byGenre]
+    .sort(
+      ([a, x], [b, y]) =>
+        Number(a === "") - Number(b === "") ||
+        y.length - x.length ||
+        genreLabel(a).localeCompare(genreLabel(b), "fr"),
+    )
+    .map(([genre, list]) => ({
+      initial: genre ? genreLabel(genre) : "Autres",
+      songs: list,
+    }));
+}
+
+/** The headings and their songs, for whichever order is chosen. */
+export function groupSongs<T extends Song>(
+  songs: T[],
+  key: SortKey,
+): { initial: string; songs: T[] }[] {
+  return key === "genre" ? groupByGenre(songs) : groupByInitial(songs, key);
 }
 
 /**
