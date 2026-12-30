@@ -1,5 +1,6 @@
 import { QrCode } from "lucide-react";
 import Link from "next/link";
+import { CoverWall } from "@/components/cover-wall";
 import { Playlist } from "@/components/playlist";
 import { ShareButton } from "@/components/share-button";
 import { SocialLinks } from "@/components/social-links";
@@ -17,14 +18,15 @@ const updated = new Date().toLocaleDateString("fr-FR", {
 
 export default function Home() {
   return (
-    <div className="mx-auto w-full max-w-xl px-4 pb-28">
-      <header className="pt-[max(2rem,calc(env(safe-area-inset-top)+1rem))]">
+    <div className="relative isolate mx-auto w-full max-w-xl px-4 pb-28">
+      <CoverWall songs={playable} />
+      <header className="pt-[max(7rem,calc(env(safe-area-inset-top)+6rem))]">
         <p className="text-xs font-semibold tracking-[0.2em] text-accent uppercase">
           Ce soir, au choix
         </p>
         <div className="mt-1.5 flex items-end justify-between gap-3">
           <div className="min-w-0">
-            <h1 className="font-display text-[42px] leading-none font-extrabold tracking-tight">
+            <h1 className="font-display text-[48px] leading-none font-extrabold tracking-tight drop-shadow-[0_2px_12px_var(--bg)]">
               {site.name}
             </h1>
             <p className="mt-1.5 font-display text-lg text-ink-muted">

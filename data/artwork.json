@@ -1,55 +1,58 @@
 {
   "songs": {
-    "bamboleo-gipsy-kings": {
-      "trackId": 958647812,
-      "cover": "3ddf556b723a26ff09664dc445c1f0c0",
-      "album": "Gipsy Kings",
-      "artistPicture": "cf928290e63e7b570c6fbc0c4a9f8e72"
+    "bad-to-the-bone-george-thorogood": {
+      "trackId": 3469516,
+      "cover": "e8f46225e87f9c7b9e1ffc89906f6346",
+      "album": "BAD TO THE BONE",
+      "artistPicture": "ef3a5ad96dd91f588ab17af83267579c"
     },
-    "bella-ciao-traditionnel": {
-      "trackId": 83308528,
-      "cover": "e3ffc601f196c67ebb6a756aa51518b0",
-      "album": "Canti Lontani Nel Tempo (Traditional Italian Songs)"
+    "born-to-be-wild-steppenwolf": {
+      "trackId": 540202122,
+      "cover": "164e4c358a1984b300a62de87cbd2948",
+      "album": "Born To Be Wild (Best Of....)",
+      "artistPicture": "9fd3e94857f8ce52f44d1facadfd3709"
     },
-    "blue-bird-ikimono-gakari": {
-      "trackId": 121134202,
-      "cover": "4e21e5785cc9099ee2b464dab6ed273c",
-      "album": "Chou Ikimonobakari Tennen Kinen Members Best Selection"
+    "chatroulette-max-boublil": {
+      "trackId": 6915320,
+      "cover": "c98692f29764f9fbc0588b6799e7224a",
+      "album": "Chatroulette",
+      "artistPicture": "be356b97cc54400f4cad2cf7ae050704"
     },
-    "ca-plane-pour-moi-plastic-bertrand": {
-      "trackId": 12216125,
-      "cover": "00abf5ccea361c45a212e73773f7c309",
-      "album": "L'Essential",
-      "artistPicture": "28b3154bc0d56b50ae642376293a2056"
+    "chebba-khaled": {
+      "trackId": 1582740,
+      "cover": "674d0c1e6374c1da381b8b3492363196",
+      "album": "1, 2, 3 Soleils",
+      "artistPicture": "483c469efb0d772f1aca7359739c80ce"
     },
-    "can-you-feel-my-heart-bring-me-the-horizon": {
-      "trackId": 65245760,
-      "cover": "38b98355bf62d69e8955ed5719535efc",
-      "album": "Sempiternal (Expanded Edition)",
-      "artistPicture": "d159e783c1f419ae27fd2deca5b89b54"
+    "chuis-bo-pzk": {
+      "trackId": 76384930,
+      "cover": "575b7f8f97067b63dfdfa7078957daa6",
+      "album": "La loi de la jungle",
+      "artistPicture": "49d8d13b6392521555780ab3e72b6c66"
     },
-    "djobi-djoba-gipsy-kings": {
-      "trackId": 958716392,
-      "cover": "437df84ac29952af1a22abc18bf62335",
-      "album": "The Essential Gipsy Kings",
-      "artistPicture": "cf928290e63e7b570c6fbc0c4a9f8e72"
+    "desole-sexion-d-assaut": {
+      "trackId": 5639256,
+      "cover": "00cb64e8f7241cd51899b88a616eecf2",
+      "album": "L'école des points vitaux",
+      "artistPicture": "8aa7f0adee4ee809244019d64c5191b5"
     },
-    "dragostea-din-tei-o-zone": {
-      "trackId": 1411240392,
-      "cover": "75a7a0c9d2afaad5aaa4d67249eaea29",
-      "album": "DiscO-Zone",
-      "artistPicture": "04ee30db2df194d7b19fc49f53a1c773"
+    "everytime-we-touch-cascada": {
+      "trackId": 79976878,
+      "cover": "51515b40c93a2ac8b4aebb2505684802",
+      "album": "Everytime We Touch (Premium Edition)",
+      "artistPicture": "88f368baf795e0f97208dec4f7a078d1"
     },
-    "garota-de-ipanema-tom-jobim": {
-      "trackId": 10968178,
-      "cover": "089a65d4ca9765bd2d27aac40709b797",
-      "album": "Inédito"
+    "eye-of-the-tiger-survivor": {
+      "trackId": 576431,
+      "cover": "e66b5d3a40f69690c1633afb73cc590c",
+      "album": "Rocky IV",
+      "artistPicture": "120fb04f94eca09d46b10bc661eb3044"
     },
-    "gurenge-lisa": {
-      "trackId": 1093334492,
-      "cover": "1f52bcd67ac5393123b3a272ceec5a5c",
-      "album": "LEO-NiNE",
-      "artistPicture": "abd3a0c8de254aba755884d74425d8d2"
+    "gangsta-s-paradise-coolio": {
+      "trackId": 1584416372,
+      "cover": "a123b2c32996a8c8664a82cb4219ce0c",
+      "album": "Gangsta's Paradise",
+      "artistPicture": "0724e94c3a5dce2b270702cfbebc376a"
     },
     "highway-to-hell-ac-dc": {
       "trackId": 92719900,
@@ -57,35 +60,23 @@
       "album": "Highway to Hell",
       "artistPicture": "7dbc950be70f997ba0cd2b39de7f2aa7"
     },
-    "hijo-de-la-luna-mecano": {
-      "trackId": 3786211662,
-      "cover": "add801939478bda961afaa51a51ebf6f",
-      "album": "Descanso Dominical / Une Femme Avec Une Femme",
-      "artistPicture": "a7335b62b37653e04be8a9ad32c7b7bd"
+    "j-aime-les-moches-max-boublil": {
+      "trackId": 7981041,
+      "cover": "5682f7ee4f8cbfefc97332e02db3ffd5",
+      "album": "J'aime les moches",
+      "artistPicture": "be356b97cc54400f4cad2cf7ae050704"
     },
-    "j-ai-demande-a-la-lune-indochine": {
-      "trackId": 870090,
-      "cover": "9675b4e3f8831b8dd027b78d97903727",
-      "album": "Paradize",
-      "artistPicture": "979737d7f35c3321476ca368d344a7e7"
+    "jailhouse-rock-elvis-presley": {
+      "trackId": 6596867,
+      "cover": "ddd830fa6768774fdc110e4388b88992",
+      "album": "The Essential Elvis Presley 3.0",
+      "artistPicture": "935d35a45e061e7640a0becfa42cef6e"
     },
-    "la-terre-est-ronde-orelsan": {
-      "trackId": 13789085,
-      "cover": "df92a3f9eece374346452bea687278f1",
-      "album": "Le Chant des sirènes",
-      "artistPicture": "cb21b6617783e6050240ba76ca9b3034"
-    },
-    "la-tristitude-oldelaf": {
-      "trackId": 12816847,
-      "cover": "e930ba2e036abe8c6d76467fce4d8676",
-      "album": "Le monde est beau",
-      "artistPicture": "52065256af3ea07de78fecf482418234"
-    },
-    "le-vent-nous-portera-noir-desir": {
-      "trackId": 14352333,
-      "cover": "5291da37fe7d88caa8f7b80c08a3ee0c",
-      "album": "Soyons désinvoltes, n'ayons l'air de rien",
-      "artistPicture": "097cc24347a4a421ff4d3b0d4e18d36b"
+    "kickstart-my-heart-motley-crue": {
+      "trackId": 3788403482,
+      "cover": "232b435cc6e78be9c8e4feedb1fd44fa",
+      "album": "The Dirt Soundtrack",
+      "artistPicture": "d529459694624ce9c7804d7612a845eb"
     },
     "les-champs-elysees-joe-dassin": {
       "trackId": 561685,
@@ -93,110 +84,89 @@
       "album": "Joe Dassin Éternel...",
       "artistPicture": "e28eada73b08a6fbf20a0ee7a06df3d8"
     },
-    "les-copains-d-abord-georges-brassens": {
-      "trackId": 2420855,
-      "cover": "99f17a2e27a41416591fb38e3794c825",
-      "album": "Les Copains D'Abord",
-      "artistPicture": "c1d1e7f0defadb4566e59e8f19fcd45e"
+    "lollipop-mika": {
+      "trackId": 953603,
+      "cover": "7d3289fd4f54de200b437a804163a6fb",
+      "album": "Life In Cartoon Motion (UK eDeluxe Album)",
+      "artistPicture": "411304c08d869b93327388d4c4e6bf38"
     },
-    "mas-que-nada-jorge-ben": {
-      "trackId": 4703131,
-      "cover": "40da228e884a8d716f46225f049da2e1",
-      "album": "Samba Esquema Novo",
-      "artistPicture": "286f47429fd6072dc1a4c4203e373f9f"
+    "long-tall-sally-little-richard": {
+      "trackId": 101753757,
+      "cover": "ee2f7030354f5fe91e25062b1f91a865",
+      "album": "Here's Little Richard",
+      "artistPicture": "c53b7d18669a0fef856fc2ef5b6cb8f5"
     },
-    "mistral-gagnant-renaud": {
-      "trackId": 5151905,
-      "cover": "83a7a070a8239c8d479fe2eb7ee38408",
-      "album": "Mistral gagnant",
-      "artistPicture": "7fb8883264e8b6f598a55e3d88aacc04"
+    "pas-de-boogie-woogie-eddy-mitchell": {
+      "trackId": 2269602,
+      "cover": "b2e2e60af19d1074f4daa8f92d9f7c59",
+      "album": "Eddy Rocker",
+      "artistPicture": "970fb97d13e779a2157900b5b9b36ac4"
     },
-    "nothing-else-matters-metallica": {
-      "trackId": 1483825282,
-      "cover": "4f2093c9d25852c8f1937ae5a47b99a6",
-      "album": "Metallica (Remastered 2021)",
-      "artistPicture": "056578a9c2007f69ce198c81875eca41"
+    "siffler-sur-la-colline-joe-dassin": {
+      "trackId": 561690,
+      "cover": "97672f0531b1e9f65473ae20eeab84b6",
+      "album": "Joe Dassin Éternel...",
+      "artistPicture": "e28eada73b08a6fbf20a0ee7a06df3d8"
     },
-    "seven-nation-army-the-white-stripes": {
-      "trackId": 1153182282,
-      "cover": "ed0929a4c44d77c4dc524a10748fc2f6",
-      "album": "The White Stripes Greatest Hits",
-      "artistPicture": "aa559e3743497b4433758c6709fb7a78"
+    "sunny-boney-m": {
+      "trackId": 3409416781,
+      "cover": "2f9d308bc7fe29c52a370c4c402b6bfd",
+      "album": "Sunny",
+      "artistPicture": "8f99753cb83e8cb5142295ea08ed70be"
     },
-    "sweet-child-o-mine-guns-n-roses": {
-      "trackId": 518458172,
-      "cover": "8bfe7b3b0985d9ff0751090fb2b6f73f",
-      "album": "Appetite For Destruction (Super Deluxe Edition)",
-      "artistPicture": "c62989722e38d7a2ab18afde3c19bc5c"
+    "vanessa-doc-gyneco": {
+      "trackId": 3134134,
+      "cover": "d341f51cee249dafd63447c63797c000",
+      "album": "Premiere consultation",
+      "artistPicture": "b36d9a149ec8eb147bc2afec95cbb01b"
     },
-    "tank-seatbelts": {
-      "trackId": 1006888182,
-      "cover": "23bda74c6dfc6697340f56936f237858",
-      "album": "COWBOY BEBOP (Original Motion Picture Soundtrack)",
-      "artistPicture": "4cee358211542b9200437f22af47c376"
+    "volare-domenico-modugno": {
+      "trackId": 121617032,
+      "cover": "ce25853b695ff6b4b4e3a6842414ef44",
+      "album": "Domenico Modugno Canta Sus Mejores Canciones",
+      "artistPicture": "780ab57d08a9de3e4138b9e746041707"
     },
-    "the-bard-s-song-in-the-forest-blind-guardian": {
-      "trackId": 669641112,
-      "cover": "b734421a13129dab6db4dc062e9e13a9",
-      "album": "Memories of a Time to Come",
-      "artistPicture": "0857e2abab8d975e4bf361fbd8e8e2f5"
+    "what-s-new-scooby-doo-simple-plan": {
+      "trackId": 1427468902,
+      "cover": "64d72bd200d4bf8ace635fd215dc6af5",
+      "album": "What's New Scooby-Doo?",
+      "artistPicture": "1e412c04fde69f9a22bd3874adf5f60d"
     },
-    "through-the-fire-and-flames-dragonforce": {
-      "trackId": 2213095667,
-      "cover": "d6b27ca7cc8be42e40b5a20d87261927",
-      "album": "Killer Elite",
-      "artistPicture": "9dfb9d035b3e932de5a2f393b3e4ec71"
+    "ymca-village-people": {
+      "trackId": 3809084112,
+      "cover": "e60b4cf21129c7d018ed03a3954e994e",
+      "album": "Can't Stop the Music (Original Soundtrack)",
+      "artistPicture": "b1c555525ead7a72f865c3d9152e48b9"
     },
-    "un-autre-monde-telephone": {
-      "trackId": 3135726,
-      "cover": "d86ac07c262af1932552f0ead253a974",
-      "album": "Best of",
-      "artistPicture": "515ab34a37147cc6ba275294b58bb3c8"
-    },
-    "unravel-tk-from-ling-tosite-sigure": {
-      "trackId": 975968052,
-      "cover": "61405c13e00050dd0aed08aa92199d98",
-      "album": "Unravel",
-      "artistPicture": "3dbbcdc888939fc6161b856dc47c9cea"
-    },
-    "wonderwall-oasis": {
-      "trackId": 985745702,
-      "cover": "ddb062c517401ee74d8a4df6f895d75e",
-      "album": "(What's The Story) Morning Glory?",
-      "artistPicture": "4bf3bc8291361eb562d188c2b92b7b86"
-    },
-    "zankoku-na-tenshi-no-thesis-yoko-takahashi": {
-      "trackId": 2228605017,
-      "cover": "b81d8073efbfad438433a0b3600d5a2f",
-      "album": "20th century Boys & Girls 2",
-      "artistPicture": "5f00dfbbfba851ce06d79d062f7830e7"
+    "you-give-love-a-bad-name-bon-jovi": {
+      "trackId": 577487242,
+      "cover": "58ca1d20e8d19c1e5f8e821d07412c74",
+      "album": "Bon Jovi Greatest Hits - The Ultimate Collection (Deluxe)",
+      "artistPicture": "3ebdb0ff80286da236109a0fc79d0cb5"
     }
   },
   "artists": {
     "AC/DC": "7dbc950be70f997ba0cd2b39de7f2aa7",
-    "Blind Guardian": "0857e2abab8d975e4bf361fbd8e8e2f5",
-    "Bring Me the Horizon": "d159e783c1f419ae27fd2deca5b89b54",
-    "DragonForce": "9dfb9d035b3e932de5a2f393b3e4ec71",
-    "Georges Brassens": "c1d1e7f0defadb4566e59e8f19fcd45e",
-    "Gipsy Kings": "cf928290e63e7b570c6fbc0c4a9f8e72",
-    "Guns N' Roses": "c62989722e38d7a2ab18afde3c19bc5c",
-    "Indochine": "979737d7f35c3321476ca368d344a7e7",
+    "Bon Jovi": "3ebdb0ff80286da236109a0fc79d0cb5",
+    "Boney M.": "8f99753cb83e8cb5142295ea08ed70be",
+    "Cascada": "88f368baf795e0f97208dec4f7a078d1",
+    "Coolio": "0724e94c3a5dce2b270702cfbebc376a",
+    "Doc Gynéco": "b36d9a149ec8eb147bc2afec95cbb01b",
+    "Domenico Modugno": "780ab57d08a9de3e4138b9e746041707",
+    "Eddy Mitchell": "970fb97d13e779a2157900b5b9b36ac4",
+    "Elvis Presley": "935d35a45e061e7640a0becfa42cef6e",
+    "George Thorogood": "ef3a5ad96dd91f588ab17af83267579c",
     "Joe Dassin": "e28eada73b08a6fbf20a0ee7a06df3d8",
-    "Jorge Ben": "286f47429fd6072dc1a4c4203e373f9f",
-    "LiSA": "abd3a0c8de254aba755884d74425d8d2",
-    "Mecano": "a7335b62b37653e04be8a9ad32c7b7bd",
-    "Metallica": "056578a9c2007f69ce198c81875eca41",
-    "Noir Désir": "097cc24347a4a421ff4d3b0d4e18d36b",
-    "O-Zone": "04ee30db2df194d7b19fc49f53a1c773",
-    "Oasis": "4bf3bc8291361eb562d188c2b92b7b86",
-    "Oldelaf": "52065256af3ea07de78fecf482418234",
-    "Orelsan": "cb21b6617783e6050240ba76ca9b3034",
-    "Plastic Bertrand": "28b3154bc0d56b50ae642376293a2056",
-    "Renaud": "7fb8883264e8b6f598a55e3d88aacc04",
-    "Seatbelts": "4cee358211542b9200437f22af47c376",
-    "Téléphone": "515ab34a37147cc6ba275294b58bb3c8",
-    "The White Stripes": "aa559e3743497b4433758c6709fb7a78",
-    "TK from Ling tosite sigure": "3dbbcdc888939fc6161b856dc47c9cea",
-    "Yoko Takahashi": "5f00dfbbfba851ce06d79d062f7830e7"
+    "Khaled": "483c469efb0d772f1aca7359739c80ce",
+    "Little Richard": "c53b7d18669a0fef856fc2ef5b6cb8f5",
+    "Max Boublil": "be356b97cc54400f4cad2cf7ae050704",
+    "Mika": "411304c08d869b93327388d4c4e6bf38",
+    "Mötley Crüe": "d529459694624ce9c7804d7612a845eb",
+    "PZK": "49d8d13b6392521555780ab3e72b6c66",
+    "Sexion d'Assaut": "8aa7f0adee4ee809244019d64c5191b5",
+    "Simple Plan": "1e412c04fde69f9a22bd3874adf5f60d",
+    "Steppenwolf": "9fd3e94857f8ce52f44d1facadfd3709",
+    "Survivor": "120fb04f94eca09d46b10bc661eb3044",
+    "Village People": "b1c555525ead7a72f865c3d9152e48b9"
   }
 }

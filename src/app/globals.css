@@ -195,3 +195,22 @@ dialog.stage[open] {
 .pop {
   animation: pop 260ms ease-out;
 }
+
+/*
+ * The wall of covers behind the header: dimmed to a backdrop, then faded
+ * into the page so the title reads on top in either theme.
+ */
+.cover-wall {
+  mask-image: linear-gradient(to bottom, black 0%, black 35%, transparent 100%);
+}
+.cover-wall::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in oklch, var(--bg) 55%, transparent),
+    color-mix(in oklch, var(--bg) 80%, transparent) 55%,
+    var(--bg)
+  );
+}
