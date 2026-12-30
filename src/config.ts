@@ -51,7 +51,9 @@ export const site = {
    * in for the Sheet, inside the browser.
    */
   live: {
-    endpoint: process.env.NEXT_PUBLIC_LIVE_ENDPOINT || "",
+    endpoint:
+      process.env.NEXT_PUBLIC_LIVE_ENDPOINT ||
+      "https://script.google.com/macros/s/AKfycbyrQsBtL3-UORqEyOuklvOHzN5SNa5w30mlWznAl1Qx-Hmqs0u67awUQqy4tRmIdamL/exec",
     /** How often an open page asks for news. */
     pollSeconds: 10,
   },
