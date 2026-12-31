@@ -146,7 +146,7 @@ describe("sorting and grouping", () => {
     );
   });
 
-  it("groups by first genre, biggest first, untagged last", () => {
+  it("files a song under each of its genres, biggest first, untagged last", () => {
     const tagged = [
       song("a", { genres: ["rock"] }),
       song("b", { genres: ["rap", "rock"] }),
@@ -156,7 +156,7 @@ describe("sorting and grouping", () => {
     assert.deepEqual(
       groupSongs(tagged, "genre").map((g) => [g.initial, g.songs.length]),
       [
-        ["Rock", 2],
+        ["Rock", 3],
         ["Rap", 1],
         ["Autres", 1],
       ],

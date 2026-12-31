@@ -172,14 +172,19 @@ export function groupByInitial<T extends Song>(
   ];
 }
 
-/** Under each song's first genre, biggest genre first; the rest at the end. */
+/**
+ * Under every genre a song has, so Scooby-Doo is found with the cartoons and
+ * with the rock; biggest genre first, songs without one at the end.
+ */
 export function groupByGenre<T extends Song>(
   songs: T[],
 ): { initial: string; songs: T[] }[] {
   const byGenre = new Map<string, T[]>();
   for (const song of sortSongs(songs, "title")) {
-    const genre = song.genres[0] ?? "";
-    byGenre.set(genre, [...(byGenre.get(genre) ?? []), song]);
+    const genres = song.genres.length > 0 ? new Set(song.genres) : [""];
+    for (const genre of genres) {
+      byGenre.set(genre, [...(byGenre.get(genre) ?? []), song]);
+    }
   }
   return [...byGenre]
     .sort(
