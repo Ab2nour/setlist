@@ -2,7 +2,7 @@
 
 import { Check } from "lucide-react";
 import type { SongWithArt } from "@/lib/artwork";
-import { genreLabel, languageFlag, type SortKey } from "@/lib/songs";
+import { genreLabel, type SortKey } from "@/lib/songs";
 import { Cover } from "./cover";
 import { VoteButton } from "./vote-button";
 
@@ -39,7 +39,6 @@ export function SongRow({ song, sort, onOpen, live }: Props) {
       : [song.title, song.artist];
   // Under a genre heading, the genre on every line would only repeat it.
   const genre = sort === "genre" ? undefined : song.genres[0];
-  const flags = song.languages.map(languageFlag).filter(Boolean).join(" ");
   const detail = [secondary, genre ? genreLabel(genre) : null]
     .filter(Boolean)
     .join(" · ");
@@ -69,11 +68,6 @@ export function SongRow({ song, sort, onOpen, live }: Props) {
               </span>
             )}
             <span className="truncate">{detail}</span>
-            {flags && (
-              <span className="shrink-0" aria-hidden="true">
-                {flags}
-              </span>
-            )}
           </span>
         </span>
       </button>
