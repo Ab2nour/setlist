@@ -4,7 +4,12 @@ import { Check, Maximize2, MicVocal, Sprout, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { imageUrl, type SongWithArt } from "@/lib/artwork";
-import { genreLabel, isInstrumental, languageLabel } from "@/lib/songs";
+import {
+  genreLabel,
+  isInstrumental,
+  languageLabel,
+  languageWithFlag,
+} from "@/lib/songs";
 import { Cover } from "./cover";
 import type { RowLive } from "./song-row";
 import { Equalizer } from "./song-row";
@@ -194,7 +199,7 @@ export function SongSheet({ song, learning, live, onClose }: Props) {
 function Tags({ song }: { song: SongWithArt }) {
   const tags = [
     ...song.genres.map(genreLabel),
-    ...song.languages.map(languageLabel),
+    ...song.languages.map(languageWithFlag),
     ...song.countries,
     ...song.instrumental.map((part) => `${languageLabel(part)} instrumentale`),
   ];

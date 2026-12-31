@@ -10,7 +10,7 @@ import {
   filterSongs,
   genreLabel,
   groupSongs,
-  languageLabel,
+  languageWithFlag,
   type SortKey,
 } from "@/lib/songs";
 import { DemoBanner } from "./demo-banner";
@@ -149,7 +149,7 @@ export function Playlist({ playable, learning }: Props) {
           options={languages}
           value={language}
           onChange={setLanguage}
-          format={languageLabel}
+          format={languageWithFlag}
         />
         {artist && (
           <div className="mt-2 flex flex-wrap gap-1.5 text-sm">

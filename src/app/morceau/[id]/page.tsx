@@ -7,7 +7,7 @@ import { LyricsView } from "@/components/lyrics-view";
 import { imageUrl } from "@/lib/artwork";
 import { loadCatalog, lyricsFor } from "@/lib/catalog";
 import { lyricsSearchUrl, parseLyrics } from "@/lib/lyrics";
-import { genreLabel, isInstrumental, languageLabel } from "@/lib/songs";
+import { genreLabel, isInstrumental, languageWithFlag } from "@/lib/songs";
 
 const { playable, learning } = loadCatalog();
 const songs = [...playable, ...learning];
@@ -43,7 +43,7 @@ export default async function SongPage({ params }: Props) {
   const stanzas = text ? parseLyrics(text) : [];
   const tags = [
     ...song.genres.map(genreLabel),
-    ...song.languages.map(languageLabel),
+    ...song.languages.map(languageWithFlag),
   ];
 
   return (

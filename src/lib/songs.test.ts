@@ -10,6 +10,7 @@ import {
   groupByInitial,
   groupSongs,
   LEVELS,
+  languageWithFlag,
   matchesQuery,
   partitionByLevel,
   type Song,
@@ -168,6 +169,13 @@ describe("sorting and grouping", () => {
       groupByInitial(songs, "artist").map((g) => g.initial),
       ["B", "G", "N", "O", "P"],
     );
+  });
+});
+
+describe("languageWithFlag", () => {
+  it("puts the flag before the name, and nothing for an unknown language", () => {
+    assert.equal(languageWithFlag("français"), "🇫🇷 Français");
+    assert.equal(languageWithFlag("latin"), "Latin");
   });
 });
 

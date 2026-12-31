@@ -68,6 +68,36 @@ export function languageLabel(value: string): string {
   return capitalise(value);
 }
 
+/**
+ * A flag per language, for the chips, the tags and the rows. A language is
+ * not a country, so it is the flag people expect: England's for English,
+ * Algeria's for Arabic, as Khaled and raï are the Arabic sung here.
+ */
+const LANGUAGE_FLAGS: Record<string, string> = {
+  français: "🇫🇷",
+  anglais: "🇬🇧",
+  espagnol: "🇪🇸",
+  italien: "🇮🇹",
+  arabe: "🇩🇿",
+  portugais: "🇧🇷",
+  allemand: "🇩🇪",
+  japonais: "🇯🇵",
+  russe: "🇷🇺",
+  roumain: "🇷🇴",
+  coréen: "🇰🇷",
+  kabyle: "🇩🇿",
+};
+
+export function languageFlag(value: string): string | null {
+  return LANGUAGE_FLAGS[value] ?? null;
+}
+
+/** "🇫🇷 Français", or the plain name for a language without a flag here. */
+export function languageWithFlag(value: string): string {
+  const flag = languageFlag(value);
+  return flag ? `${flag} ${languageLabel(value)}` : languageLabel(value);
+}
+
 /** Lower case, no accents, no punctuation: "Ça plane pour moi" → "ca plane pour moi". */
 export function fold(text: string): string {
   return text
