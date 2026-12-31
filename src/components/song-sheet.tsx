@@ -4,7 +4,7 @@ import { Check, Maximize2, MicVocal, Sprout, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { imageUrl, type SongWithArt } from "@/lib/artwork";
-import { genreLabel, languageLabel } from "@/lib/songs";
+import { genreLabel, isInstrumental, languageLabel } from "@/lib/songs";
 import { Cover } from "./cover";
 import type { RowLive } from "./song-row";
 import { Equalizer } from "./song-row";
@@ -144,13 +144,15 @@ export function SongSheet({ song, learning, live, onClose }: Props) {
                   {live ? "En grand" : "Me la montrer en grand"}
                 </button>
               </div>
-              <Link
-                href={`/morceau/${shown.id}/`}
-                className="mt-2.5 flex h-12 items-center justify-center gap-2 rounded-2xl border border-line bg-surface/70 font-semibold"
-              >
-                <MicVocal className="size-5" />
-                Les paroles, pour chanter
-              </Link>
+              {!isInstrumental(shown) && (
+                <Link
+                  href={`/morceau/${shown.id}/`}
+                  className="mt-2.5 flex h-12 items-center justify-center gap-2 rounded-2xl border border-line bg-surface/70 font-semibold"
+                >
+                  <MicVocal className="size-5" />
+                  Les paroles, pour chanter
+                </Link>
+              )}
               <p className="mt-3 text-center text-sm text-ink-muted">
                 {live
                   ? "Les plus demandées passent en premier."

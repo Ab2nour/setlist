@@ -1,4 +1,4 @@
-import { ArrowLeft, ExternalLink, Music2 } from "lucide-react";
+import { ArrowLeft, ExternalLink, Guitar, Music2 } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -7,7 +7,7 @@ import { LyricsView } from "@/components/lyrics-view";
 import { imageUrl } from "@/lib/artwork";
 import { loadCatalog, lyricsFor } from "@/lib/catalog";
 import { lyricsSearchUrl, parseLyrics } from "@/lib/lyrics";
-import { genreLabel, languageLabel } from "@/lib/songs";
+import { genreLabel, isInstrumental, languageLabel } from "@/lib/songs";
 
 const { playable, learning } = loadCatalog();
 const songs = [...playable, ...learning];
@@ -105,6 +105,16 @@ export default async function SongPage({ params }: Props) {
       <div className="mt-10">
         {stanzas.length > 0 ? (
           <LyricsView stanzas={stanzas} />
+        ) : isInstrumental(song) ? (
+          <section className="rounded-3xl bg-surface-2/70 px-6 py-9 text-center">
+            <Guitar className="mx-auto size-8 text-accent" />
+            <p className="mt-3 font-display text-xl font-semibold">
+              Pas de paroles, que de la guitare
+            </p>
+            <p className="mt-2 text-ink-muted">
+              Celui-là s'écoute : installe-toi et laisse-toi porter.
+            </p>
+          </section>
         ) : (
           <section className="rounded-3xl border border-dashed border-line px-6 py-9 text-center">
             <Music2 className="mx-auto size-8 text-accent" />

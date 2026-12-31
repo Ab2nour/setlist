@@ -45,6 +45,11 @@ const GENRE_LABELS: Record<string, string> = {
   rap: "Rap",
 };
 
+/** Played without words: its page has no lyrics to look for. */
+export function isInstrumental(song: Pick<Song, "genres">): boolean {
+  return song.genres.includes("instrumental");
+}
+
 export function capitalise(text: string): string {
   return text.charAt(0).toLocaleUpperCase("fr") + text.slice(1);
 }

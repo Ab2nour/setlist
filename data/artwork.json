@@ -83,6 +83,10 @@
       "album": "Gangsta's Paradise",
       "artistPicture": "0724e94c3a5dce2b270702cfbebc376a"
     },
+    "gratitude-amin-toofani": {
+      "none": true,
+      "pinned": true
+    },
     "highway-to-hell-ac-dc": {
       "trackId": 92719900,
       "cover": "de48d988a82fc401f4b9bafc2639f7d0",
@@ -94,6 +98,10 @@
       "cover": "e1d8894c83313a0fd5dfab266a37168b",
       "album": "Greatest Hits, Vol.1",
       "artistPicture": "13ff3fb9ce04d808362f487ca36543b9"
+    },
+    "impro-flamenco": {
+      "none": true,
+      "pinned": true
     },
     "j-aime-les-moches-max-boublil": {
       "trackId": 7981041,
@@ -136,6 +144,12 @@
       "cover": "e2b36a9fda865cb2e9ed1476b6291a7d",
       "album": "Curtain Call: The Hits",
       "artistPicture": "0f30bbd33a680030054af004d698d6ac"
+    },
+    "malaguena-traditionnel": {
+      "trackId": 85686704,
+      "cover": "550ac0bfb22a2ec3f0ec28a26e4e26d0",
+      "album": "Romance of Spain",
+      "pinned": true
     },
     "partenaire-particulier-partenaire-particulier": {
       "trackId": 2838140,
@@ -231,6 +245,7 @@
   "artists": {
     "AC/DC": "7dbc950be70f997ba0cd2b39de7f2aa7",
     "Alestorm": "a8d45a58050501f624e1f3d20c9ba614",
+    "Amin Toofani": "43ff3f18f9f74db550d12a312d17de21",
     "Bon Jovi": "3ebdb0ff80286da236109a0fc79d0cb5",
     "Boney M.": "8f99753cb83e8cb5142295ea08ed70be",
     "Cascada": "88f368baf795e0f97208dec4f7a078d1",

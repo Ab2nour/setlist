@@ -227,6 +227,20 @@
     "level": null
   },
   {
+    "id": "gratitude-amin-toofani",
+    "title": "Gratitude",
+    "artist": "Amin Toofani",
+    "genres": [
+      "instrumental"
+    ],
+    "languages": [],
+    "countries": [
+      "Iran"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "highway-to-hell-ac-dc",
     "title": "Highway to Hell",
     "artist": "AC/DC",
@@ -254,6 +268,21 @@
     ],
     "countries": [
       "USA"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "impro-flamenco",
+    "title": "Impro flamenco",
+    "artist": null,
+    "genres": [
+      "flamenco",
+      "instrumental"
+    ],
+    "languages": [],
+    "countries": [
+      "Espagne"
     ],
     "instrumental": [],
     "level": null
@@ -367,6 +396,21 @@
     ],
     "countries": [
       "USA"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "malaguena-traditionnel",
+    "title": "Malagueña",
+    "artist": "Traditionnel",
+    "genres": [
+      "flamenco",
+      "instrumental"
+    ],
+    "languages": [],
+    "countries": [
+      "Espagne"
     ],
     "instrumental": [],
     "level": null
