@@ -145,11 +145,11 @@
       "album": "Curtain Call: The Hits",
       "artistPicture": "0f30bbd33a680030054af004d698d6ac"
     },
-    "malaguena-traditionnel": {
-      "trackId": 85686704,
-      "cover": "550ac0bfb22a2ec3f0ec28a26e4e26d0",
-      "album": "Romance of Spain",
-      "pinned": true
+    "malaguena-ernesto-lecuona": {
+      "trackId": 903540242,
+      "cover": "f32edf1707f3ee466bd2157b968c930d",
+      "album": "Spanish Doll",
+      "artistPicture": "e80a6a413744469091448a7727fa5fcb"
     },
     "partenaire-particulier-partenaire-particulier": {
       "trackId": 2838140,
@@ -254,6 +254,7 @@
     "Doc Gynéco": "b36d9a149ec8eb147bc2afec95cbb01b",
     "Eddy Mitchell": "970fb97d13e779a2157900b5b9b36ac4",
     "Eminem": "0f30bbd33a680030054af004d698d6ac",
+    "Ernesto Lecuona": "e80a6a413744469091448a7727fa5fcb",
     "Gayle": "b735aafb607178ed023518ffd88e3fe6",
     "George Thorogood": "ef3a5ad96dd91f588ab17af83267579c",
     "Gipsy Kings": "cf928290e63e7b570c6fbc0c4a9f8e72",

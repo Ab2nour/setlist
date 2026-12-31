@@ -108,11 +108,12 @@ export default async function SongPage({ params }: Props) {
         ) : isInstrumental(song) ? (
           <section className="rounded-3xl bg-surface-2/70 px-6 py-9 text-center">
             <Guitar className="mx-auto size-8 text-accent" />
-            <p className="mt-3 font-display text-xl font-semibold">
-              Pas de paroles, que de la guitare
+            <p className="mt-3 font-display text-xl font-semibold text-balance">
+              {song.note?.title ?? "Pas de paroles, que de la guitare"}
             </p>
-            <p className="mt-2 text-ink-muted">
-              Celui-là s'écoute : installe-toi et laisse-toi porter.
+            <p className="mt-2 text-pretty text-ink-muted">
+              {song.note?.text ??
+                "Celui-là s'écoute : installe-toi et laisse-toi porter."}
             </p>
           </section>
         ) : (

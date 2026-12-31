@@ -20,6 +20,8 @@ export type Song = {
   /** Which instrumental parts are played (`partie_instrumentale`). */
   instrumental: string[];
   level: Level | null;
+  /** Shown on the song's page in place of the lyrics, written by hand. */
+  note?: { title: string; text: string };
 };
 
 /**
