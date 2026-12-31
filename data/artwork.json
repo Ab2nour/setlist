@@ -18,6 +18,12 @@
       "album": "BAD TO THE BONE",
       "artistPicture": "ef3a5ad96dd91f588ab17af83267579c"
     },
+    "billie-jean-michael-jackson": {
+      "trackId": 4603408,
+      "cover": "a0ad67d1beb761f2cb9f8b60e5bcf07a",
+      "album": "Michael Jackson's This Is It",
+      "artistPicture": "97fae13b2b30e4aec2e8c9e0c7839d92"
+    },
     "bob-l-eponge-generique-bob-l-eponge": {
       "trackId": 4409348701,
       "cover": "74f53a6f1f0e8fb9152fdaf0f69938f7",
@@ -266,6 +272,7 @@
     "Joe Dassin": "e28eada73b08a6fbf20a0ee7a06df3d8",
     "Khaled": "483c469efb0d772f1aca7359739c80ce",
     "Max Boublil": "be356b97cc54400f4cad2cf7ae050704",
+    "Michael Jackson": "97fae13b2b30e4aec2e8c9e0c7839d92",
     "Michel Sardou": "b9457446054559e0e124faf471bda457",
     "Mika": "411304c08d869b93327388d4c4e6bf38",
     "Mötley Crüe": "d529459694624ce9c7804d7612a845eb",

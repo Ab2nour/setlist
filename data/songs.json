@@ -49,6 +49,22 @@
     "level": null
   },
   {
+    "id": "billie-jean-michael-jackson",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "genres": [
+      "pop"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "bob-l-eponge-generique-bob-l-eponge",
     "title": "Bob l'éponge (générique)",
     "artist": "Bob l'éponge",
@@ -570,7 +586,8 @@
     "title": "Toutes les nuits",
     "artist": "Colonel Reyel",
     "genres": [
-      "pop urbaine"
+      "pop urbaine",
+      "zouk"
     ],
     "languages": [
       "français"
