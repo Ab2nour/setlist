@@ -24,6 +24,6 @@ export function lyricsSearchUrl(song: {
   title: string;
   artist: string | null;
 }): string {
-  const q = [song.artist, song.title].filter(Boolean).join(" ");
-  return `https://genius.com/search?q=${encodeURIComponent(q)}`;
+  const q = ["paroles", song.title, song.artist].filter(Boolean).join(" ");
+  return `https://www.google.com/search?q=${encodeURIComponent(q)}`;
 }

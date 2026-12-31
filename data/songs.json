@@ -1,5 +1,38 @@
 [
   {
+    "id": "abcdefu-gayle",
+    "title": "abcdefu",
+    "artist": "Gayle",
+    "genres": [
+      "pop"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "alabina-ishtar",
+    "title": "Alabina",
+    "artist": "Ishtar",
+    "genres": [
+      "gipsy"
+    ],
+    "languages": [
+      "arabe",
+      "espagnol"
+    ],
+    "countries": [
+      "France"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "bad-to-the-bone-george-thorogood",
     "title": "Bad to the Bone",
     "artist": "George Thorogood",
@@ -35,6 +68,22 @@
     "id": "born-to-be-wild-steppenwolf",
     "title": "Born to Be Wild",
     "artist": "Steppenwolf",
+    "genres": [
+      "rock"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "boulevard-of-broken-dreams-green-day",
+    "title": "Boulevard of Broken Dreams",
+    "artist": "Green Day",
     "genres": [
       "rock"
     ],
@@ -146,6 +195,22 @@
     "level": null
   },
   {
+    "id": "feel-good-inc-gorillaz",
+    "title": "Feel Good Inc.",
+    "artist": "Gorillaz",
+    "genres": [
+      "pop"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [
+      "Royaume-Uni"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "gangsta-s-paradise-coolio",
     "title": "Gangsta's Paradise",
     "artist": "Coolio",
@@ -178,6 +243,22 @@
     "level": null
   },
   {
+    "id": "hit-the-road-jack-ray-charles",
+    "title": "Hit the Road Jack",
+    "artist": "Ray Charles",
+    "genres": [
+      "soul"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "j-aime-les-moches-max-boublil",
     "title": "J'aime les moches",
     "artist": "Max Boublil",
@@ -195,17 +276,17 @@
     "level": null
   },
   {
-    "id": "jailhouse-rock-elvis-presley",
-    "title": "Jailhouse Rock",
-    "artist": "Elvis Presley",
+    "id": "keelhauled-alestorm",
+    "title": "Keelhauled",
+    "artist": "Alestorm",
     "genres": [
-      "rock'n'roll"
+      "folk-metal"
     ],
     "languages": [
       "anglais"
     ],
     "countries": [
-      "USA"
+      "Royaume-Uni"
     ],
     "instrumental": [],
     "level": null
@@ -243,6 +324,22 @@
     "level": null
   },
   {
+    "id": "les-lacs-du-connemara-michel-sardou",
+    "title": "Les Lacs du Connemara",
+    "artist": "Michel Sardou",
+    "genres": [
+      "chanson française"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [
+      "France"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "lollipop-mika",
     "title": "Lollipop",
     "artist": "Mika",
@@ -259,11 +356,11 @@
     "level": null
   },
   {
-    "id": "long-tall-sally-little-richard",
-    "title": "Long Tall Sally",
-    "artist": "Little Richard",
+    "id": "lose-yourself-eminem",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
     "genres": [
-      "rock'n'roll"
+      "rap"
     ],
     "languages": [
       "anglais"
@@ -275,11 +372,43 @@
     "level": null
   },
   {
+    "id": "partenaire-particulier-partenaire-particulier",
+    "title": "Partenaire particulier",
+    "artist": "Partenaire Particulier",
+    "genres": [
+      "pop"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [
+      "France"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "pas-de-boogie-woogie-eddy-mitchell",
     "title": "Pas de Boogie Woogie",
     "artist": "Eddy Mitchell",
     "genres": [
       "rock",
+      "chanson française"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [
+      "France"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "santiano-hugues-aufray",
+    "title": "Santiano",
+    "artist": "Hugues Aufray",
+    "genres": [
       "chanson française"
     ],
     "languages": [
@@ -324,6 +453,22 @@
     "level": null
   },
   {
+    "id": "snow-hey-oh-red-hot-chili-peppers",
+    "title": "Snow (Hey Oh)",
+    "artist": "Red Hot Chili Peppers",
+    "genres": [
+      "rock"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "sunny-boney-m",
     "title": "Sunny",
     "artist": "Boney M.",
@@ -335,6 +480,38 @@
     ],
     "countries": [
       "Allemagne"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "the-house-of-the-rising-sun-the-animals",
+    "title": "The House of the Rising Sun",
+    "artist": "The Animals",
+    "genres": [
+      "rock"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [
+      "Royaume-Uni"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
+    "id": "the-trooper-iron-maiden",
+    "title": "The Trooper",
+    "artist": "Iron Maiden",
+    "genres": [
+      "heavy-metal"
+    ],
+    "languages": [
+      "anglais"
+    ],
+    "countries": [
+      "Royaume-Uni"
     ],
     "instrumental": [],
     "level": null

@@ -1,5 +1,17 @@
 {
   "songs": {
+    "abcdefu-gayle": {
+      "trackId": 1437070342,
+      "cover": "137883cc0d312240318d61a1b005846f",
+      "album": "abcdefu",
+      "artistPicture": "b735aafb607178ed023518ffd88e3fe6"
+    },
+    "alabina-ishtar": {
+      "trackId": 1206077482,
+      "cover": "9a84c892fef5b801df0639491a107732",
+      "album": "Salma Ya Salama",
+      "artistPicture": "65b2583c14446196dbe8d9b08b948b0d"
+    },
     "bad-to-the-bone-george-thorogood": {
       "trackId": 3469516,
       "cover": "e8f46225e87f9c7b9e1ffc89906f6346",
@@ -16,6 +28,12 @@
       "cover": "164e4c358a1984b300a62de87cbd2948",
       "album": "Born To Be Wild (Best Of....)",
       "artistPicture": "9fd3e94857f8ce52f44d1facadfd3709"
+    },
+    "boulevard-of-broken-dreams-green-day": {
+      "trackId": 6611231,
+      "cover": "4a2497e819405074b107b3bce1d95cf9",
+      "album": "Boulevard of Broken Dreams",
+      "artistPicture": "690381cc69a21802b5d95b0460afb6a3"
     },
     "chatroulette-max-boublil": {
       "trackId": 6915320,
@@ -53,6 +71,12 @@
       "album": "Rocky IV",
       "artistPicture": "120fb04f94eca09d46b10bc661eb3044"
     },
+    "feel-good-inc-gorillaz": {
+      "trackId": 3129407,
+      "cover": "3dc29a565149240729afc08e1f251b46",
+      "album": "Demon Days",
+      "artistPicture": "ebbb1c133ed0220c714b9ed5d254561f"
+    },
     "gangsta-s-paradise-coolio": {
       "trackId": 1584416372,
       "cover": "a123b2c32996a8c8664a82cb4219ce0c",
@@ -65,17 +89,23 @@
       "album": "Highway to Hell",
       "artistPicture": "7dbc950be70f997ba0cd2b39de7f2aa7"
     },
+    "hit-the-road-jack-ray-charles": {
+      "trackId": 62882810,
+      "cover": "e1d8894c83313a0fd5dfab266a37168b",
+      "album": "Greatest Hits, Vol.1",
+      "artistPicture": "13ff3fb9ce04d808362f487ca36543b9"
+    },
     "j-aime-les-moches-max-boublil": {
       "trackId": 7981041,
       "cover": "5682f7ee4f8cbfefc97332e02db3ffd5",
       "album": "J'aime les moches",
       "artistPicture": "be356b97cc54400f4cad2cf7ae050704"
     },
-    "jailhouse-rock-elvis-presley": {
-      "trackId": 6596867,
-      "cover": "ddd830fa6768774fdc110e4388b88992",
-      "album": "The Essential Elvis Presley 3.0",
-      "artistPicture": "935d35a45e061e7640a0becfa42cef6e"
+    "keelhauled-alestorm": {
+      "trackId": 137814929,
+      "cover": "f09493c64e7a75a29ee9034bcd70545a",
+      "album": "Black Sails at Midnight",
+      "artistPicture": "a8d45a58050501f624e1f3d20c9ba614"
     },
     "kickstart-my-heart-motley-crue": {
       "trackId": 3788403482,
@@ -89,23 +119,41 @@
       "album": "Joe Dassin Éternel...",
       "artistPicture": "e28eada73b08a6fbf20a0ee7a06df3d8"
     },
+    "les-lacs-du-connemara-michel-sardou": {
+      "trackId": 882920,
+      "cover": "e53e5f3d98300714b72dbe6903292035",
+      "album": "Les Lacs Du Connemara",
+      "artistPicture": "b9457446054559e0e124faf471bda457"
+    },
     "lollipop-mika": {
       "trackId": 953603,
       "cover": "7d3289fd4f54de200b437a804163a6fb",
       "album": "Life In Cartoon Motion (UK eDeluxe Album)",
       "artistPicture": "411304c08d869b93327388d4c4e6bf38"
     },
-    "long-tall-sally-little-richard": {
-      "trackId": 101753757,
-      "cover": "ee2f7030354f5fe91e25062b1f91a865",
-      "album": "Here's Little Richard",
-      "artistPicture": "c53b7d18669a0fef856fc2ef5b6cb8f5"
+    "lose-yourself-eminem": {
+      "trackId": 1109731,
+      "cover": "e2b36a9fda865cb2e9ed1476b6291a7d",
+      "album": "Curtain Call: The Hits",
+      "artistPicture": "0f30bbd33a680030054af004d698d6ac"
+    },
+    "partenaire-particulier-partenaire-particulier": {
+      "trackId": 2838140,
+      "cover": "090ffaf196fdc94fc3dbee3dfb866704",
+      "album": "Le son des années 80",
+      "artistPicture": "61700f6e1ad67abed4b75d0f980256b5"
     },
     "pas-de-boogie-woogie-eddy-mitchell": {
       "trackId": 2269602,
       "cover": "b2e2e60af19d1074f4daa8f92d9f7c59",
       "album": "Eddy Rocker",
       "artistPicture": "970fb97d13e779a2157900b5b9b36ac4"
+    },
+    "santiano-hugues-aufray": {
+      "trackId": 2235136,
+      "cover": "06ddd13c5a7e1be4f9168b66e4e7b01a",
+      "album": "Santiano",
+      "artistPicture": "940c375a1160f8dbcd423f261c0dc353"
     },
     "sara-perche-ti-amo-ricchi-e-poveri": {
       "trackId": 636405,
@@ -119,11 +167,29 @@
       "album": "Joe Dassin Éternel...",
       "artistPicture": "e28eada73b08a6fbf20a0ee7a06df3d8"
     },
+    "snow-hey-oh-red-hot-chili-peppers": {
+      "trackId": 680518,
+      "cover": "a3a4028b1192c50d82a579439cbfc4af",
+      "album": "Stadium Arcadium",
+      "artistPicture": "238f5524a401dfdd5cac685f0f7989bd"
+    },
     "sunny-boney-m": {
       "trackId": 3409416781,
       "cover": "2f9d308bc7fe29c52a370c4c402b6bfd",
       "album": "Sunny",
       "artistPicture": "8f99753cb83e8cb5142295ea08ed70be"
+    },
+    "the-house-of-the-rising-sun-the-animals": {
+      "trackId": 107659972,
+      "cover": "f0a4128d9e9b59a183a6234ff5379c33",
+      "album": "The Animals (The Best)",
+      "artistPicture": "1233cddd435ae668c5ab1aa2ac73e9e4"
+    },
+    "the-trooper-iron-maiden": {
+      "trackId": 3155089,
+      "cover": "f4df1d0cc2d586cefd98dde8da717acd",
+      "album": "Ed Hunter",
+      "artistPicture": "497e5e47668e13a3fb1312a4754eaa65"
     },
     "vanessa-doc-gyneco": {
       "trackId": 3134134,
@@ -158,27 +224,38 @@
   },
   "artists": {
     "AC/DC": "7dbc950be70f997ba0cd2b39de7f2aa7",
+    "Alestorm": "a8d45a58050501f624e1f3d20c9ba614",
     "Bon Jovi": "3ebdb0ff80286da236109a0fc79d0cb5",
     "Boney M.": "8f99753cb83e8cb5142295ea08ed70be",
     "Cascada": "88f368baf795e0f97208dec4f7a078d1",
     "Coolio": "0724e94c3a5dce2b270702cfbebc376a",
     "Doc Gynéco": "b36d9a149ec8eb147bc2afec95cbb01b",
     "Eddy Mitchell": "970fb97d13e779a2157900b5b9b36ac4",
-    "Elvis Presley": "935d35a45e061e7640a0becfa42cef6e",
+    "Eminem": "0f30bbd33a680030054af004d698d6ac",
+    "Gayle": "b735aafb607178ed023518ffd88e3fe6",
     "George Thorogood": "ef3a5ad96dd91f588ab17af83267579c",
     "Gipsy Kings": "cf928290e63e7b570c6fbc0c4a9f8e72",
+    "Gorillaz": "ebbb1c133ed0220c714b9ed5d254561f",
+    "Green Day": "690381cc69a21802b5d95b0460afb6a3",
+    "Hugues Aufray": "940c375a1160f8dbcd423f261c0dc353",
+    "Iron Maiden": "497e5e47668e13a3fb1312a4754eaa65",
+    "Ishtar": "65b2583c14446196dbe8d9b08b948b0d",
     "Joe Dassin": "e28eada73b08a6fbf20a0ee7a06df3d8",
     "Khaled": "483c469efb0d772f1aca7359739c80ce",
-    "Little Richard": "c53b7d18669a0fef856fc2ef5b6cb8f5",
     "Max Boublil": "be356b97cc54400f4cad2cf7ae050704",
+    "Michel Sardou": "b9457446054559e0e124faf471bda457",
     "Mika": "411304c08d869b93327388d4c4e6bf38",
     "Mötley Crüe": "d529459694624ce9c7804d7612a845eb",
+    "Partenaire Particulier": "61700f6e1ad67abed4b75d0f980256b5",
     "PZK": "49d8d13b6392521555780ab3e72b6c66",
+    "Ray Charles": "13ff3fb9ce04d808362f487ca36543b9",
+    "Red Hot Chili Peppers": "238f5524a401dfdd5cac685f0f7989bd",
     "Ricchi e Poveri": "ddafc65f2103161d307df0c40754969f",
     "Sexion d'Assaut": "8aa7f0adee4ee809244019d64c5191b5",
     "Simple Plan": "1e412c04fde69f9a22bd3874adf5f60d",
     "Steppenwolf": "9fd3e94857f8ce52f44d1facadfd3709",
     "Survivor": "120fb04f94eca09d46b10bc661eb3044",
+    "The Animals": "1233cddd435ae668c5ab1aa2ac73e9e4",
     "Village People": "b1c555525ead7a72f865c3d9152e48b9"
   }
 }

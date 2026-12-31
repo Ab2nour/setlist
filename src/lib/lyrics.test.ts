@@ -20,10 +20,10 @@ describe("parseLyrics", () => {
 });
 
 describe("lyricsSearchUrl", () => {
-  it("searches the artist and the title", () => {
+  it("searches Google for the title and the artist", () => {
     assert.equal(
       lyricsSearchUrl({ title: "Désolé", artist: "Sexion d'Assaut" }),
-      "https://genius.com/search?q=Sexion%20d'Assaut%20D%C3%A9sol%C3%A9",
+      "https://www.google.com/search?q=paroles%20D%C3%A9sol%C3%A9%20Sexion%20d'Assaut",
     );
   });
 });
