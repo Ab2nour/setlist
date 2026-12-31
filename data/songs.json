@@ -517,6 +517,22 @@
     "level": null
   },
   {
+    "id": "toutes-les-nuits-colonel-reyel",
+    "title": "Toutes les nuits",
+    "artist": "Colonel Reyel",
+    "genres": [
+      "reggae"
+    ],
+    "languages": [
+      "français"
+    ],
+    "countries": [
+      "France"
+    ],
+    "instrumental": [],
+    "level": null
+  },
+  {
     "id": "vanessa-doc-gyneco",
     "title": "Vanessa",
     "artist": "Doc Gynéco",

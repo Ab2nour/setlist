@@ -191,6 +191,12 @@
       "album": "Ed Hunter",
       "artistPicture": "497e5e47668e13a3fb1312a4754eaa65"
     },
+    "toutes-les-nuits-colonel-reyel": {
+      "trackId": 10100698,
+      "cover": "64f6f972c47cc5baf44e07275f6e1751",
+      "album": "Toutes les nuits",
+      "artistPicture": "470ef89ead1613bacc5ad6c1a396abe4"
+    },
     "vanessa-doc-gyneco": {
       "trackId": 3134134,
       "cover": "d341f51cee249dafd63447c63797c000",
@@ -228,6 +234,7 @@
     "Bon Jovi": "3ebdb0ff80286da236109a0fc79d0cb5",
     "Boney M.": "8f99753cb83e8cb5142295ea08ed70be",
     "Cascada": "88f368baf795e0f97208dec4f7a078d1",
+    "Colonel Reyel": "470ef89ead1613bacc5ad6c1a396abe4",
     "Coolio": "0724e94c3a5dce2b270702cfbebc376a",
     "Doc Gynéco": "b36d9a149ec8eb147bc2afec95cbb01b",
     "Eddy Mitchell": "970fb97d13e779a2157900b5b9b36ac4",
